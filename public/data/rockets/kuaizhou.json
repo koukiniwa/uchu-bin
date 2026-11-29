@@ -33,10 +33,10 @@
       "name": "Kuaizhou 11 | Unknown Payload",
       "rocket": "Kuaizhou 11",
       "mission": "Unknown Payload",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "month": 12,
-      "time": null,
-      "tentative": true,
+      "time": "11:55",
+      "tentative": false,
       "provider": "ExPace（航天科工火箭技術）",
       "country": "CN",
       "pad": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -44,9 +44,9 @@
       "orbit": "Unknown",
       "timezone": "Asia/Shanghai",
       "descriptionEn": "Details TBD.",
-      "status": "TBC",
+      "status": "Go",
       "descriptionJa": "詳細は未定。"
     }
   ],
-  "updated": "2026-11-27T00:00:35.801Z"
+  "updated": "2026-11-29T22:17:36.214Z"
 }
