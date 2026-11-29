@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-28T23:34:03.526Z",
+  "updated": "2026-11-29T05:55:17.135Z",
   "featured": [
     {
       "id": "13270554-4bdb-42ae-916f-1bb54492204f",
       "rocket": "Long March 6C",
-      "mission": "Unknown Payload",
-      "description": "Details TBD.",
+      "mission": "4 satellites",
+      "description": "Share-ride of 4 commercial Earth observation and technology demonstration satellites to SSO, including CAS' AIRSAT-12 & 13 X-band radar Earth observation satellites. Details TBD.",
       "highlight": "中国の国家宇宙機関CASCによる打ち上げだが、ペイロードの詳細は一切公表されておらず、その秘密主義的な性格が注目を集めている。Long March 6Cは比較的新しい派生型ロケットであり、今後の運用実績を積む上でも重要なミッションとなる。軍事偵察衛星や機密性の高い技術実証機が搭載される可能性が高く、宇宙安全保障の観点からも各国が動向を注視している。",
       "date": "2026-11-29",
-      "time": "03:50",
+      "time": "03:53",
       "tentative": false,
       "provider": "China Aerospace Science and Technology Corporation",
       "country": "CN",
       "pad": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "status": "Go",
-      "orbit": "Unknown"
+      "status": "Success",
+      "orbit": "Sun-Synchronous Orbit"
     },
     {
       "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
