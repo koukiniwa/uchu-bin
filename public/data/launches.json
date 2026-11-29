@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:16:41.876Z",
+  "updated": "2026-11-29T15:11:54.280Z",
   "launches": [
     {
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
@@ -409,16 +409,6 @@
       "date": "2026-11-27",
       "country": "US",
       "provider": "Rocket Lab",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "b00f0e9a-48d6-4f26-9cb5-7d19169ff7c4",
-      "rocket": "Long March 2D",
-      "mission": "Yaogan 49 Group 01",
-      "date": "2026-11-26",
-      "country": "CN",
-      "provider": "China Aerospace Science and Technology Corporation",
       "result": "success",
       "resultLabel": "成功"
     }
