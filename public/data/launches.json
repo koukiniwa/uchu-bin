@@ -1,25 +1,6 @@
 {
-  "updated": "2026-11-29T15:11:54.280Z",
+  "updated": "2026-11-30T00:39:37.014Z",
   "launches": [
-    {
-      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-      "rocket": "Falcon 9",
-      "mission": "Cygnus CRS-2 NG-25",
-      "date": "2026-11-29",
-      "month": 11,
-      "time": "15:47",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Cape Canaveral SFS, FL, USA",
-      "padDetail": "ケープカナベラル宇宙軍基地 SLC-40",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/New_York",
-      "descriptionEn": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
-      "status": "Go",
-      "descriptionJa": "これはOrbital ATKの無人補給宇宙船Cygnusの25回目のフライトであり、NASAとの商業補給サービス契約の下でInternational Space Stationへの24回目のフライトである。"
-    },
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
       "name": "Falcon 9 Block 5 | USSF-380",
@@ -27,7 +8,7 @@
       "mission": "USSF-380",
       "date": "2026-11-30",
       "month": 11,
-      "time": "02:26",
+      "time": "04:22",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
@@ -379,9 +360,37 @@
       "descriptionEn": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
       "status": "TBD",
       "descriptionJa": "複数の衛星の相乗りによる打ち上げ。OrbitAID Aerospaceの軌道上給油実証衛星AayulSAT-1Aを含む。その他のペイロードは未定。"
+    },
+    {
+      "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
+      "name": "Vikram-I | NILA III & SCOPE",
+      "rocket": "Vikram-I",
+      "mission": "NILA III & SCOPE",
+      "date": "2026-12-31",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "Skyroot Aerospace",
+      "country": "IN",
+      "pad": "Satish Dhawan Space Centre, India",
+      "padDetail": "サティッシュ・ダワン宇宙センター 第1射点",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Asia/Kolkata",
+      "descriptionEn": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
+      "status": "TBD"
     }
   ],
   "recent": [
+    {
+      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
+      "rocket": "Falcon 9",
+      "mission": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+      "date": "2026-11-29",
+      "country": "US",
+      "provider": "SpaceX",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "13270554-4bdb-42ae-916f-1bb54492204f",
       "rocket": "Long March 6C",
@@ -399,16 +408,6 @@
       "date": "2026-11-27",
       "country": "CN",
       "provider": "China Aerospace Science and Technology Corporation",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "2093e4fc-ac8c-4296-a1b5-deececee6a72",
-      "rocket": "Electron",
-      "mission": "Night Owls Never Sleep (StriX Launch 14)",
-      "date": "2026-11-27",
-      "country": "US",
-      "provider": "Rocket Lab",
       "result": "success",
       "resultLabel": "成功"
     }
