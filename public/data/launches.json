@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:39:37.014Z",
+  "updated": "2026-11-30T03:58:22.802Z",
   "launches": [
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
@@ -377,7 +377,8 @@
       "orbit": "低軌道（LEO）",
       "timezone": "Asia/Kolkata",
       "descriptionEn": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
-      "status": "TBD"
+      "status": "TBD",
+      "descriptionJa": "Skyroot Aerospaceの Vikram-I ロケットの2回目の打ち上げ。\n\n搭載される2つのペイロード：\n- HEX20（インド）の NILA III 衛星（4U キューブサット）。OhmSpace（イタリア）の高温レジスタジェット/3Dプリント電気推進システムを試験し、高推力軌道操作を実行する\n- Skyrootの SCOPE 衛星（4U キューブサット）\n\nExolunchドイツがキューブサットデプロイヤーを提供する。"
     }
   ],
   "recent": [
