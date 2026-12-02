@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:03:51.639Z",
+  "updated": "2026-12-02T04:02:37.960Z",
   "launches": [
     {
       "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
@@ -21,25 +21,6 @@
       "descriptionJa": "詳細は未定。"
     },
     {
-      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "name": "Falcon 9 Block 5 | NROL-132",
-      "rocket": "Falcon 9",
-      "mission": "NROL-132",
-      "date": "2026-12-03",
-      "month": 12,
-      "time": "20:16",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-      "status": "Go",
-      "descriptionJa": "SpaceXとNorthrop Grummanによって構築され、National Reconnaissance Officeのための偵察衛星コンステレーションの16番目のバッチであり、画像化およびその他の偵察能力を提供するためのものである。"
-    },
-    {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "name": "Falcon 9 Block 5 | CHORUS",
       "rocket": "Falcon 9",
@@ -57,6 +38,25 @@
       "descriptionEn": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivalled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
       "status": "Go",
       "descriptionJa": "CHORUSはMDAの次世代地球観測衛星群であり、53.5度、高度600 kmの低軌道に配置された2つのレーダー衛星（C帯SARおよびX帯SAR）で構成されており、X帯がC帯より60分後を進行します。多様なセンサーを備いた協調的衛星群として、CHORUSは多様でユニークな画像とデータソースを統合し、新たなレベルのほぼリアルタイムの洞察と革新的な地球観測サービスを提供します。ユニークな中傾斜軌道で運用されるCHORUSは、昼夜を問わず、天候条件に関わらず撮像でき、カバレッジエリアの最大95%への日次アクセスが可能です。業界をリードする700km幅の撮像スワスから準メートル級の高解像度まで、CHORUSは単一のミッションで市場で利用可能な最も広範で比類のない地球観測レーダー撮像能力を提供します。\n\nまた、このミッションにはICEYEおよびPECCYからの2つの衛星も搭載されています。"
+    },
+    {
+      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+      "name": "Falcon 9 Block 5 | NROL-132",
+      "rocket": "Falcon 9",
+      "mission": "NROL-132",
+      "date": "2026-12-04",
+      "month": 12,
+      "time": "20:02",
+      "tentative": false,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+      "status": "Go",
+      "descriptionJa": "SpaceXとNorthrop Grummanによって構築され、National Reconnaissance Officeのための偵察衛星コンステレーションの16番目のバッチであり、画像化およびその他の偵察能力を提供するためのものである。"
     },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -152,25 +152,6 @@
       "descriptionEn": "BlackSky Gen-3 Earth-imaging satellites",
       "status": "TBD",
       "descriptionJa": "BlackSky Gen-3 地球観測衛星"
-    },
-    {
-      "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
-      "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-      "rocket": "Spectrum",
-      "mission": "AT-Astra and Others (Spectrum Flight 3)",
-      "date": "2026-12-31",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "Isar Aerospace",
-      "country": "DE",
-      "pad": "Andøya Spaceport",
-      "padDetail": "Orbital Launch Pad",
-      "orbit": "太陽同期軌道（SSO）",
-      "timezone": "Europe/Oslo",
-      "descriptionEn": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
-      "status": "TBD",
-      "descriptionJa": "Isar Spectrumローンチビークルの第3回テスト飛行。このローンチではR-SpaceのAT-Astra/IOD-01を含む様々な衛星を搭載し、ENPULSION、SUNBOOSTER GmbH、Synopsis Planetのための軌道上での実証を行う。"
     },
     {
       "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
@@ -379,6 +360,25 @@
       "descriptionEn": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
       "status": "TBD",
       "descriptionJa": "Astrobotic Griffinランダーとそのエンジンのデモンストレーションフライト。当初はNASA VIPERミッション用に契約されていた。空いたペイロード枠には、AstrolabのFLIP（FLEX Lunar Innovation Platform）月面ローバーが搭載される。"
+    },
+    {
+      "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
+      "name": "H3-30 | IGS Optical Diversification 1",
+      "rocket": "H3",
+      "mission": "IGS Optical Diversification 1",
+      "date": "2027-01-10",
+      "month": 1,
+      "time": "23:00",
+      "tentative": false,
+      "provider": "三菱重工業",
+      "country": "JP",
+      "pad": "Tanegashima Space Center, Japan",
+      "padDetail": "種子島宇宙センター 吉信射点",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Asia/Tokyo",
+      "descriptionEn": "The IGS Optical Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
+      "status": "Go",
+      "descriptionJa": "IGS Optical Diversification 1は日本の光学偵察衛星である。この衛星はCabinet Satellite Information Centerによって運用されている。この衛星は日本の国防と民間の自然災害監視の両方に役立つ。"
     }
   ],
   "recent": [
@@ -409,16 +409,6 @@
       "date": "2026-11-29",
       "country": "US",
       "provider": "SpaceX",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "13270554-4bdb-42ae-916f-1bb54492204f",
-      "rocket": "Long March 6C",
-      "mission": "4 satellites",
-      "date": "2026-11-29",
-      "country": "CN",
-      "provider": "China Aerospace Science and Technology Corporation",
       "result": "success",
       "resultLabel": "成功"
     }
