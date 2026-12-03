@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-02T04:02:37.960Z",
+  "updated": "2026-12-03T04:38:24.863Z",
   "launches": [
-    {
-      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
-      "name": "Kuaizhou 11 | Unknown Payload",
-      "rocket": "Kuaizhou 11",
-      "mission": "Unknown Payload",
-      "date": "2026-12-02",
-      "month": 12,
-      "time": "11:55",
-      "tentative": false,
-      "provider": "ExPace（航天科工火箭技術）",
-      "country": "CN",
-      "pad": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "padDetail": "Launch Area 95A",
-      "orbit": "Unknown",
-      "timezone": "Asia/Shanghai",
-      "descriptionEn": "Details TBD.",
-      "status": "Go",
-      "descriptionJa": "詳細は未定。"
-    },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "name": "Falcon 9 Block 5 | CHORUS",
@@ -35,9 +16,9 @@
       "padDetail": "ケープカナベラル宇宙軍基地 SLC-40",
       "orbit": "低軌道（LEO）",
       "timezone": "America/New_York",
-      "descriptionEn": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivalled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
+      "descriptionEn": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
       "status": "Go",
-      "descriptionJa": "CHORUSはMDAの次世代地球観測衛星群であり、53.5度、高度600 kmの低軌道に配置された2つのレーダー衛星（C帯SARおよびX帯SAR）で構成されており、X帯がC帯より60分後を進行します。多様なセンサーを備いた協調的衛星群として、CHORUSは多様でユニークな画像とデータソースを統合し、新たなレベルのほぼリアルタイムの洞察と革新的な地球観測サービスを提供します。ユニークな中傾斜軌道で運用されるCHORUSは、昼夜を問わず、天候条件に関わらず撮像でき、カバレッジエリアの最大95%への日次アクセスが可能です。業界をリードする700km幅の撮像スワスから準メートル級の高解像度まで、CHORUSは単一のミッションで市場で利用可能な最も広範で比類のない地球観測レーダー撮像能力を提供します。\n\nまた、このミッションにはICEYEおよびPECCYからの2つの衛星も搭載されています。"
+      "descriptionJa": "CHORUSはMDAの次世代地球観測コンステレーションであり、53.5度、高度600 kmのLEOに配置された2つのレーダー衛星（C帯SAR及びX帯SAR）で構成されています。X帯はC帯より60分後行します。複数センサーの協調型コンステレーションであるCHORUSは、多様でユニークな画像とデータソースを統合し、ほぼリアルタイムの洞察と革新的な地球観測サービスの新しいレベルをもたらします。ユニークな中傾斜軌道で運用されるCHORUSは、昼夜を問わず気象条件に関わらず撮像でき、カバレッジエリアの最大95%への1日1回のアクセスが可能です。業界最先端の幅700 kmの撮像スワスから1メートル未満の高解像度まで、CHORUSは単一ミッションで市場で利用可能な最も広範囲で無敵の地球観測レーダー撮像能力を提供します。\n\nまた、このミッションにはICEYEとPECCYからの2つの衛星も搭載されています。"
     },
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -379,9 +360,48 @@
       "descriptionEn": "The IGS Optical Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
       "status": "Go",
       "descriptionJa": "IGS Optical Diversification 1は日本の光学偵察衛星である。この衛星はCabinet Satellite Information Centerによって運用されている。この衛星は日本の国防と民間の自然災害監視の両方に役立つ。"
+    },
+    {
+      "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
+      "name": "Atlas V N22 | Starliner-1",
+      "rocket": "Atlas V N22",
+      "mission": "Starliner-1",
+      "date": "2027-01-14",
+      "month": 1,
+      "time": null,
+      "tentative": true,
+      "provider": "ULA（ユナイテッド・ローンチ・アライアンス）",
+      "country": "",
+      "pad": "Cape Canaveral SFS, FL, USA",
+      "padDetail": "ケープカナベラル宇宙軍基地 SLC-41",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/New_York",
+      "descriptionEn": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
+      "status": "TBD",
+      "descriptionJa": "Starliner-1はNASAの商業乗員プログラムの一環として、International Space Stationへの初めての運用飛行のStarlinderスペースクラフトである。2024年のCrew Flight Testミッション中にStarlinderスペースクラフトのRCS姿勢制御システムの問題により、このミッションはNASAにより乗員を搭載しないように再スコープされた。代わりに、軌道上実験室に必要な貨物を運搬し、Crew Flight Testミッション後に実装されたシステムアップグレードの飛行中検証を可能にする。"
     }
   ],
   "recent": [
+    {
+      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+      "rocket": "Soyuz 2",
+      "mission": "16 x Rassvet-3",
+      "date": "2026-12-02",
+      "country": "RU",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "result": "success",
+      "resultLabel": "成功"
+    },
+    {
+      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+      "rocket": "Kuaizhou 11",
+      "mission": "DEAR-6 & DEAR-11",
+      "date": "2026-12-02",
+      "country": "CN",
+      "provider": "ExPace",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "8b46d360-6b3b-423f-9036-d5568e485624",
       "rocket": "Kinetica 1",
@@ -389,26 +409,6 @@
       "date": "2026-12-01",
       "country": "CN",
       "provider": "CAS Space",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-      "rocket": "Falcon 9",
-      "mission": "USSF-380",
-      "date": "2026-11-30",
-      "country": "",
-      "provider": "SpaceX",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "rocket": "Falcon 9",
-      "mission": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-      "date": "2026-11-29",
-      "country": "US",
-      "provider": "SpaceX",
       "result": "success",
       "resultLabel": "成功"
     }
