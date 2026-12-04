@@ -29,6 +29,25 @@
   "articles": [],
   "upcoming": [
     {
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "name": "Long March 4B | Unknown Payload",
+      "rocket": "Long March 4B",
+      "mission": "Unknown Payload",
+      "date": "2026-12-09",
+      "month": 12,
+      "time": "23:25",
+      "tentative": false,
+      "provider": "CASC（中国航天科技集団）",
+      "country": "CN",
+      "pad": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "padDetail": "Launch Area 94 (SLS-2 / 603)",
+      "orbit": "Unknown",
+      "timezone": "Asia/Shanghai",
+      "descriptionEn": "Details TBD.",
+      "status": "Go",
+      "descriptionJa": "詳細は未定です。"
+    },
+    {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
       "name": "Long March 12 | SatNet LEO Group TBD?",
       "rocket": "Long March 12",
@@ -65,26 +84,7 @@
       "descriptionEn": "First test launch of CASC/CALT’s Long March 10A rocket. Payload is expected to be a prototype of the Low Earth Orbit mission version of the Mengzhou crew spacecraft.",
       "status": "TBD",
       "descriptionJa": "CASC/CALTのLong March 10Aロケットの初号機試験打ち上げ。搭載物はMengzhou有人宇宙船の低軌道ミッション版のプロトタイプであると予想されている。"
-    },
-    {
-      "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-      "name": "Long March 12A | Flight 2",
-      "rocket": "Long March 12A",
-      "mission": "Flight 2",
-      "date": "2026-12-31",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "CASC（中国航天科技集団）",
-      "country": "CN",
-      "pad": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "padDetail": "酒泉衛星発射センター",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Asia/Shanghai",
-      "descriptionEn": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-      "status": "TBD",
-      "descriptionJa": "CASC/SASTのLong March 12Aロケットの2番目のテスト打ち上げ。ペイロードのアイデンティティはTBD。"
     }
   ],
-  "updated": "2026-12-01T05:58:47.606Z"
+  "updated": "2026-12-04T22:42:11.994Z"
 }
