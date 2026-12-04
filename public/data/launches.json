@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:44:35.934Z",
+  "updated": "2026-12-04T05:45:49.430Z",
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -46,8 +46,8 @@
       "mission": "OneWeb 21",
       "date": "2026-12-06",
       "month": 12,
-      "time": null,
-      "tentative": true,
+      "time": "15:54",
+      "tentative": false,
       "provider": "SpaceX",
       "country": "",
       "pad": "Vandenberg SFB, CA, USA",
@@ -55,7 +55,7 @@
       "orbit": "極軌道",
       "timezone": "America/Los_Angeles",
       "descriptionEn": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-      "status": "TBC",
+      "status": "Go",
       "descriptionJa": "OneWeb衛星コンステレーション用の32基の衛星のバッチ。個人消費者向けのグローバルインターネットブロードバンドサービスを提供することを目的としている。このコンステレーションは、各々約150 kgのマイクロ衛星約648基（このうち60基はスペア）で構成される予定であり、低軌道からKu帯で運用される。"
     },
     {
@@ -78,6 +78,44 @@
       "descriptionJa": "中国の国有企業China Satellite Network Groupが運営するSatNet衛星群向けの低軌道通信衛星9機。\n\nこの衛星群は最終的に13000機の衛星で構成される予定である。"
     },
     {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "rocket": "Falcon 9",
+      "mission": "NROL-53",
+      "date": "2026-12-10",
+      "month": 12,
+      "time": "14:01",
+      "tentative": false,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "Unknown",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+      "status": "Go",
+      "descriptionJa": "国防偵察局向けの機密ペイロード。打ち上げ方位角が逆行軌道への打ち上げを示していることから、次世代レーダー画像衛星と推測されている。"
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "rocket": "Falcon 9",
+      "mission": "USSF-xxx (\"TH-4\")",
+      "date": "2026-12-13",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "極軌道",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+      "status": "TBC",
+      "descriptionJa": "USSF公式指定はTBD。\n\nアメリカ宇宙軍の機密ミッション。SB-AMTIプログラム向けのStarshield衛星のバッチを搭載している可能性がある。\n\nSpace Based Airborne Target Indicator Program（SB-AMTI）は、宇宙から航空目標を感知・追跡する継続的なグローバル能力の確立を通じて、Space Forceの能力をJoint Forceに向上させることを目指している。これは、敵対者が高度化した対接近・地域拒否（A2/AD）システムを開発するにつれて、移動する目標を追跡する上で困難が増している軍事航空プラットフォームを補完するものである。これらの低軌道衛星は、層状で高度に耐性のある追跡アーキテクチャの要件を満たす。"
+    },
+    {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "name": "Ariane 62 | Metop-SG B1",
       "rocket": "Ariane 6",
@@ -95,6 +133,25 @@
       "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
       "status": "Go",
       "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "rocket": "Starship",
+      "mission": "Starlink Group 31-3 (Starship Flight 16)",
+      "date": "2026-12-31",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "US",
+      "pad": "SpaceX Starbase, TX, USA",
+      "padDetail": "スターベース（テキサス州）",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Chicago",
+      "descriptionEn": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
+      "status": "TBD",
+      "descriptionJa": "2段式Starship打ち上げロケットの16回目の試験飛行、およびStarship V3の5回目の飛行。Starlink衛星（Starlink Group 31-3）を低軌道に投入するStarshipの3回目の飛行。"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -322,63 +379,6 @@
       "descriptionEn": "Maiden flight of the Zéphyr small launch vehicle.",
       "status": "TBD",
       "descriptionJa": "Zéphyr小型ロケットの初飛行。"
-    },
-    {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Falcon Heavy | Griffin Mission One",
-      "rocket": "Falcon Heavy",
-      "mission": "Griffin Mission One",
-      "date": "2027-01-06",
-      "month": 1,
-      "time": null,
-      "tentative": true,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Kennedy Space Center, FL, USA",
-      "padDetail": "ケネディ宇宙センター LC-39A",
-      "orbit": "月軌道",
-      "timezone": "America/New_York",
-      "descriptionEn": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-      "status": "TBD",
-      "descriptionJa": "Astrobotic Griffinランダーとそのエンジンのデモンストレーションフライト。当初はNASA VIPERミッション用に契約されていた。空いたペイロード枠には、AstrolabのFLIP（FLEX Lunar Innovation Platform）月面ローバーが搭載される。"
-    },
-    {
-      "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
-      "name": "H3-30 | IGS Optical Diversification 1",
-      "rocket": "H3",
-      "mission": "IGS Optical Diversification 1",
-      "date": "2027-01-10",
-      "month": 1,
-      "time": "23:00",
-      "tentative": false,
-      "provider": "三菱重工業",
-      "country": "JP",
-      "pad": "Tanegashima Space Center, Japan",
-      "padDetail": "種子島宇宙センター 吉信射点",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Asia/Tokyo",
-      "descriptionEn": "The IGS Optical Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
-      "status": "Go",
-      "descriptionJa": "IGS Optical Diversification 1は日本の光学偵察衛星である。この衛星はCabinet Satellite Information Centerによって運用されている。この衛星は日本の国防と民間の自然災害監視の両方に役立つ。"
-    },
-    {
-      "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
-      "name": "Atlas V N22 | Starliner-1",
-      "rocket": "Atlas V N22",
-      "mission": "Starliner-1",
-      "date": "2027-01-14",
-      "month": 1,
-      "time": null,
-      "tentative": true,
-      "provider": "ULA（ユナイテッド・ローンチ・アライアンス）",
-      "country": "",
-      "pad": "Cape Canaveral SFS, FL, USA",
-      "padDetail": "ケープカナベラル宇宙軍基地 SLC-41",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/New_York",
-      "descriptionEn": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
-      "status": "TBD",
-      "descriptionJa": "Starliner-1はNASAの商業乗員プログラムの一環として、International Space Stationへの初めての運用飛行のStarlinderスペースクラフトである。2024年のCrew Flight Testミッション中にStarlinderスペースクラフトのRCS姿勢制御システムの問題により、このミッションはNASAにより乗員を搭載しないように再スコープされた。代わりに、軌道上実験室に必要な貨物を運搬し、Crew Flight Testミッション後に実装されたシステムアップグレードの飛行中検証を可能にする。"
     }
   ],
   "recent": [
@@ -399,16 +399,6 @@
       "date": "2026-12-02",
       "country": "CN",
       "provider": "ExPace",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-      "rocket": "Kinetica 1",
-      "mission": "Tiangang Group 01",
-      "date": "2026-12-01",
-      "country": "CN",
-      "provider": "CAS Space",
       "result": "success",
       "resultLabel": "成功"
     }
