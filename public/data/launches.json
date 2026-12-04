@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-04T05:45:49.430Z",
+  "updated": "2026-12-04T14:25:01.771Z",
   "launches": [
-    {
-      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-      "name": "Falcon 9 Block 5 | CHORUS",
-      "rocket": "Falcon 9",
-      "mission": "CHORUS",
-      "date": "2026-12-04",
-      "month": 12,
-      "time": "12:55",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Cape Canaveral SFS, FL, USA",
-      "padDetail": "ケープカナベラル宇宙軍基地 SLC-40",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/New_York",
-      "descriptionEn": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
-      "status": "Go",
-      "descriptionJa": "CHORUSはMDAの次世代地球観測コンステレーションであり、53.5度、高度600 kmのLEOに配置された2つのレーダー衛星（C帯SAR及びX帯SAR）で構成されています。X帯はC帯より60分後行します。複数センサーの協調型コンステレーションであるCHORUSは、多様でユニークな画像とデータソースを統合し、ほぼリアルタイムの洞察と革新的な地球観測サービスの新しいレベルをもたらします。ユニークな中傾斜軌道で運用されるCHORUSは、昼夜を問わず気象条件に関わらず撮像でき、カバレッジエリアの最大95%への1日1回のアクセスが可能です。業界最先端の幅700 kmの撮像スワスから1メートル未満の高解像度まで、CHORUSは単一ミッションで市場で利用可能な最も広範囲で無敵の地球観測レーダー撮像能力を提供します。\n\nまた、このミッションにはICEYEとPECCYからの2つの衛星も搭載されています。"
-    },
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "Falcon 9 Block 5 | NROL-132",
@@ -27,7 +8,7 @@
       "mission": "NROL-132",
       "date": "2026-12-04",
       "month": 12,
-      "time": "20:02",
+      "time": "20:17",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
@@ -57,6 +38,25 @@
       "descriptionEn": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
       "status": "Go",
       "descriptionJa": "OneWeb衛星コンステレーション用の32基の衛星のバッチ。個人消費者向けのグローバルインターネットブロードバンドサービスを提供することを目的としている。このコンステレーションは、各々約150 kgのマイクロ衛星約648基（このうち60基はスペア）で構成される予定であり、低軌道からKu帯で運用される。"
+    },
+    {
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "name": "Long March 4B | Unknown Payload",
+      "rocket": "Long March 4B",
+      "mission": "Unknown Payload",
+      "date": "2026-12-09",
+      "month": 12,
+      "time": "23:25",
+      "tentative": false,
+      "provider": "CASC（中国航天科技集団）",
+      "country": "CN",
+      "pad": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "padDetail": "Launch Area 94 (SLS-2 / 603)",
+      "orbit": "Unknown",
+      "timezone": "Asia/Shanghai",
+      "descriptionEn": "Details TBD.",
+      "status": "Go",
+      "descriptionJa": "詳細は未定です。"
     },
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -382,6 +382,16 @@
     }
   ],
   "recent": [
+    {
+      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
+      "rocket": "Falcon 9",
+      "mission": "CHORUS",
+      "date": "2026-12-04",
+      "country": "US",
+      "provider": "SpaceX",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
       "rocket": "Soyuz 2",
