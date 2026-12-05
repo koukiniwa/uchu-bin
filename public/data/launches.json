@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-05T04:06:19.434Z",
+  "updated": "2026-12-05T22:11:19.516Z",
   "launches": [
-    {
-      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "name": "Falcon 9 Block 5 | NROL-132",
-      "rocket": "Falcon 9",
-      "mission": "NROL-132",
-      "date": "2026-12-05",
-      "month": 12,
-      "time": "19:48",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-      "status": "Go",
-      "descriptionJa": "SpaceXとNorthrop Grummanによって構築され、National Reconnaissance Officeのための偵察衛星コンステレーションの16番目のバッチであり、画像化およびその他の偵察能力を提供するためのものである。"
-    },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -379,9 +360,38 @@
       "descriptionEn": "Maiden flight of the Zéphyr small launch vehicle.",
       "status": "TBD",
       "descriptionJa": "Zéphyr小型ロケットの初飛行。"
+    },
+    {
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+      "name": "Falcon Heavy | Griffin Mission One",
+      "rocket": "Falcon Heavy",
+      "mission": "Griffin Mission One",
+      "date": "2027-01-06",
+      "month": 1,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "US",
+      "pad": "Kennedy Space Center, FL, USA",
+      "padDetail": "ケネディ宇宙センター LC-39A",
+      "orbit": "月軌道",
+      "timezone": "America/New_York",
+      "descriptionEn": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
+      "status": "TBD",
+      "descriptionJa": "Astrobotic Griffin着陸機およびそのエンジンのデモンストレーション飛行であり、当初はNASA VIPER（Volatiles Investigating Polar Exploration Rover）ミッション向けに契約されていた。空いたペイロードスポットは、AstrolabのFLIP（FLEX Lunar Innovation Platform）月面ローバーのホストとなる。"
     }
   ],
   "recent": [
+    {
+      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+      "rocket": "Falcon 9",
+      "mission": "NROL-132",
+      "date": "2026-12-05",
+      "country": "",
+      "provider": "SpaceX",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "rocket": "Falcon 9",
@@ -399,16 +409,6 @@
       "date": "2026-12-03",
       "country": "RU",
       "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
-      "rocket": "Kuaizhou 11",
-      "mission": "DEAR-6 & DEAR-11",
-      "date": "2026-12-02",
-      "country": "CN",
-      "provider": "ExPace",
       "result": "success",
       "resultLabel": "成功"
     }
