@@ -1,18 +1,6 @@
 {
   "launches": [
     {
-      "id": "1b23eb18-e06e-4058-9b42-e95ca0980511",
-      "name": "Spectrum | Onward and Upward",
-      "status": "Launch Successful",
-      "date": "2026-09-05T23:42:12.370Z"
-    },
-    {
-      "id": "153ef8ef-b12b-43f4-a4bf-05b225c0cd37",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-24",
-      "status": "Launch Successful",
-      "date": "2026-09-06T18:34:00.118Z"
-    },
-    {
       "id": "95eb9265-bdbe-43ad-b08c-6be7eb4e58f4",
       "name": "Long March 4B | Yaogan 53-01 to 03/56-01 to 03",
       "status": "Launch Successful",
@@ -431,6 +419,12 @@
       "name": "Falcon 9 Block 5 | CHORUS",
       "status": "Launch in Flight",
       "date": "2026-12-04T17:22:07.926Z"
+    },
+    {
+      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+      "name": "Falcon 9 Block 5 | NROL-132",
+      "status": "Launch Successful",
+      "date": "2026-12-05T23:25:56.006Z"
     }
   ]
 }
