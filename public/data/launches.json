@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:26:24.892Z",
+  "updated": "2026-12-06T03:42:51.215Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -399,16 +399,6 @@
       "date": "2026-12-04",
       "country": "US",
       "provider": "SpaceX",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-      "rocket": "Soyuz 2",
-      "mission": "16 x Rassvet-3",
-      "date": "2026-12-03",
-      "country": "RU",
-      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
       "result": "success",
       "resultLabel": "成功"
     }
