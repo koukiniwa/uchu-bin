@@ -107,28 +107,8 @@
     }
   ],
   "articles": [],
-  "upcoming": [
-    {
-      "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
-      "name": "H3-30 | IGS Optical Diversification 1",
-      "rocket": "H3",
-      "mission": "IGS Optical Diversification 1",
-      "date": "2027-01-10",
-      "month": 1,
-      "time": "23:00",
-      "tentative": false,
-      "provider": "三菱重工業",
-      "country": "JP",
-      "pad": "Tanegashima Space Center, Japan",
-      "padDetail": "種子島宇宙センター 吉信射点",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Asia/Tokyo",
-      "descriptionEn": "The IGS Optical Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
-      "status": "Go",
-      "descriptionJa": "IGS Optical Diversification 1は日本の光学偵察衛星である。この衛星はCabinet Satellite Information Centerによって運用されている。この衛星は日本の国防と民間の自然災害監視の両方に役立つ。"
-    }
-  ],
-  "updated": "2026-12-03T17:27:42.633Z",
+  "upcoming": [],
+  "updated": "2026-12-06T22:29:43.753Z",
   "_launches": [
     {
       "id": "b89ab080-66c3-4831-85a9-38d85da71d30",

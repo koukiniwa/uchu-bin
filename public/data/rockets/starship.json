@@ -133,6 +133,26 @@
     }
   ],
   "articles": [],
-  "upcoming": [],
-  "updated": "2026-12-03T17:25:31.041Z"
+  "upcoming": [
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "rocket": "Starship",
+      "mission": "Starlink Group 31-3 (Starship Flight 16)",
+      "date": "2026-12-31",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "US",
+      "pad": "SpaceX Starbase, TX, USA",
+      "padDetail": "スターベース（テキサス州）",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Chicago",
+      "descriptionEn": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
+      "status": "TBD",
+      "descriptionJa": "2段式Starship打ち上げロケットの16回目の試験飛行、およびStarship V3の5回目の飛行。Starlink衛星（Starlink Group 31-3）を低軌道に投入するStarshipの3回目の飛行。"
+    }
+  ],
+  "updated": "2026-12-06T22:27:32.544Z"
 }
