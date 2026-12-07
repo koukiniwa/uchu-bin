@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:01:51.715Z",
+  "updated": "2026-12-07T14:45:33.038Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -40,25 +40,6 @@
       "descriptionJa": "詳細は未定です。"
     },
     {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "rocket": "Long March 12",
-      "mission": "SatNet LEO Group TBD?",
-      "date": "2026-12-10",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "CASC（中国航天科技集団）",
-      "country": "CN",
-      "pad": "Wenchang Space Launch Site, People's Republic of China",
-      "padDetail": "Commercial LC-2",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Asia/Shanghai",
-      "descriptionEn": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-      "status": "TBC",
-      "descriptionJa": "中国の国有企業China Satellite Network Groupが運営するSatNet衛星群向けの低軌道通信衛星9機。\n\nこの衛星群は最終的に13000機の衛星で構成される予定である。"
-    },
-    {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "Falcon 9 Block 5 | NROL-53",
       "rocket": "Falcon 9",
@@ -78,6 +59,25 @@
       "descriptionJa": "国防偵察局向けの機密ペイロード。打ち上げ方位角が逆行軌道への打ち上げを示していることから、次世代レーダー画像衛星と推測されている。"
     },
     {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "name": "Long March 4B | Unknown Payload",
+      "rocket": "Long March 4B",
+      "mission": "Unknown Payload",
+      "date": "2026-12-11",
+      "month": 12,
+      "time": "03:10",
+      "tentative": false,
+      "provider": "CASC（中国航天科技集団）",
+      "country": "CN",
+      "pad": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "padDetail": "Launch Complex 9",
+      "orbit": "Unknown",
+      "timezone": "Asia/Shanghai",
+      "descriptionEn": "Details TBD.",
+      "status": "Go",
+      "descriptionJa": "詳細は未定です。"
+    },
+    {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
       "rocket": "Falcon 9",
@@ -95,6 +95,25 @@
       "descriptionEn": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
       "status": "TBC",
       "descriptionJa": "USSF公式指定はTBD。\n\nアメリカ宇宙軍の機密ミッション。SB-AMTIプログラム向けのStarshield衛星のバッチを搭載している可能性がある。\n\nSpace Based Airborne Target Indicator Program（SB-AMTI）は、宇宙から航空目標を感知・追跡する継続的なグローバル能力の確立を通じて、Space Forceの能力をJoint Forceに向上させることを目指している。これは、敵対者が高度化した対接近・地域拒否（A2/AD）システムを開発するにつれて、移動する目標を追跡する上で困難が増している軍事航空プラットフォームを補完するものである。これらの低軌道衛星は、層状で高度に耐性のある追跡アーキテクチャの要件を満たす。"
+    },
+    {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "rocket": "Long March 12",
+      "mission": "SatNet LEO Group TBD?",
+      "date": "2026-12-14",
+      "month": 12,
+      "time": "07:25",
+      "tentative": false,
+      "provider": "CASC（中国航天科技集団）",
+      "country": "CN",
+      "pad": "Wenchang Space Launch Site, People's Republic of China",
+      "padDetail": "Commercial LC-2",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Asia/Shanghai",
+      "descriptionEn": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+      "status": "Go",
+      "descriptionJa": "中国の国有企業China Satellite Network Groupが運営するSatNet衛星群向けの低軌道通信衛星9機。\n\nこの衛星群は最終的に13000機の衛星で構成される予定である。"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -343,42 +362,23 @@
       "descriptionJa": "Skyroot Aerospaceの Vikram-I ロケットの2回目の打ち上げ。\n\n搭載される2つのペイロード：\n- HEX20（インド）の NILA III 衛星（4U キューブサット）。OhmSpace（イタリア）の高温レジスタジェット/3Dプリント電気推進システムを試験し、高推力軌道操作を実行する\n- Skyrootの SCOPE 衛星（4U キューブサット）\n\nExolunchドイツがキューブサットデプロイヤーを提供する。"
     },
     {
-      "id": "ed2bf159-ee2d-4b60-bb8e-e964c005c8d9",
-      "name": "Zéphyr | Maiden Flight",
-      "rocket": "Zéphyr",
-      "mission": "Maiden Flight",
-      "date": "2026-12-31",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "Latitude",
-      "country": "",
-      "pad": "Etlaq Spaceport",
-      "padDetail": "Launch Complex 3",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Asia/Muscat",
-      "descriptionEn": "Maiden flight of the Zéphyr small launch vehicle.",
-      "status": "TBD",
-      "descriptionJa": "Zéphyr小型ロケットの初飛行。"
-    },
-    {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Falcon Heavy | Griffin Mission One",
-      "rocket": "Falcon Heavy",
-      "mission": "Griffin Mission One",
-      "date": "2027-01-06",
+      "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
+      "name": "H3-30 | IGS Optical Diversification 1",
+      "rocket": "H3",
+      "mission": "IGS Optical Diversification 1",
+      "date": "2027-01-10",
       "month": 1,
-      "time": null,
-      "tentative": true,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Kennedy Space Center, FL, USA",
-      "padDetail": "ケネディ宇宙センター LC-39A",
-      "orbit": "月軌道",
-      "timezone": "America/New_York",
-      "descriptionEn": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-      "status": "TBD",
-      "descriptionJa": "Astrobotic Griffin着陸機およびそのエンジンのデモンストレーション飛行であり、当初はNASA VIPER（Volatiles Investigating Polar Exploration Rover）ミッション向けに契約されていた。空いたペイロードスポットは、AstrolabのFLIP（FLEX Lunar Innovation Platform）月面ローバーのホストとなる。"
+      "time": "23:00",
+      "tentative": false,
+      "provider": "三菱重工業",
+      "country": "JP",
+      "pad": "Tanegashima Space Center, Japan",
+      "padDetail": "種子島宇宙センター 吉信射点",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Asia/Tokyo",
+      "descriptionEn": "The IGS Optical Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
+      "status": "Go",
+      "descriptionJa": "IGS Optical Diversification 1は日本の光学偵察衛星である。この衛星は内閣衛星情報センターによって運用されている。この衛星は日本の国防と市民の自然災害監視の両方に役立つ。"
     }
   ],
   "recent": [
@@ -388,16 +388,6 @@
       "mission": "NROL-132",
       "date": "2026-12-05",
       "country": "",
-      "provider": "SpaceX",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-      "rocket": "Falcon 9",
-      "mission": "CHORUS",
-      "date": "2026-12-04",
-      "country": "US",
       "provider": "SpaceX",
       "result": "success",
       "resultLabel": "成功"

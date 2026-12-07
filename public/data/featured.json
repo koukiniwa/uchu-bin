@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-07T03:01:52.031Z",
+  "updated": "2026-12-07T14:45:33.363Z",
   "featured": [
-    {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "rocket": "Falcon Heavy",
-      "mission": "Griffin Mission One",
-      "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-      "highlight": "NASAの月探査計画に関わるAstroboticのグリフィン着陸機のデモ飛行で、もともとは月の水氷を調べるVIPERローバーの輸送を担う予定だったミッション。VIPERがキャンセルされたことで搭載ペイロードが変更となり、Astrolabの月面ローバー「FLIP」が代わりに搭載されることになった。民間企業が月着陸技術を実証する重要な一歩として、今後の月面開発を占う注目の飛行だ。",
-      "date": "2027-01-06",
-      "time": null,
-      "tentative": true,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Kennedy Space Center, FL, USA",
-      "status": "TBD",
-      "orbit": "Lunar Orbit"
-    },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
       "rocket": "H3",
