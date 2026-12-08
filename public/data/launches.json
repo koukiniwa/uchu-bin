@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-07T14:45:33.038Z",
+  "updated": "2026-12-08T03:44:43.240Z",
   "launches": [
-    {
-      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "name": "Falcon 9 Block 5 | OneWeb 21",
-      "rocket": "Falcon 9",
-      "mission": "OneWeb 21",
-      "date": "2026-12-07",
-      "month": 12,
-      "time": "15:50",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "極軌道",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-      "status": "Go",
-      "descriptionJa": "OneWeb衛星コンステレーション用の32基の衛星のバッチ。個人消費者向けのグローバルインターネットブロードバンドサービスを提供することを目的としている。このコンステレーションは、各々約150 kgのマイクロ衛星約648基（このうち60基はスペア）で構成される予定であり、低軌道からKu帯で運用される。"
-    },
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
       "name": "Long March 4B | Unknown Payload",
@@ -78,23 +59,40 @@
       "descriptionJa": "詳細は未定です。"
     },
     {
-      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
-      "rocket": "Falcon 9",
-      "mission": "USSF-xxx (\"TH-4\")",
-      "date": "2026-12-13",
+      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+      "name": "Electron | BlackSky Gen-3 6",
+      "rocket": "Electron",
+      "mission": "BlackSky Gen-3 6",
+      "date": "2026-12-11",
       "month": 12,
       "time": null,
       "tentative": true,
+      "provider": "Rocket Lab",
+      "country": "NZ",
+      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "padDetail": "Unknown Pad",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Pacific/Auckland",
+      "descriptionEn": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+      "status": "TBC"
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "name": "Falcon 9 Block 5 | USSF-321",
+      "rocket": "Falcon 9",
+      "mission": "USSF-321",
+      "date": "2026-12-13",
+      "month": 12,
+      "time": "00:20",
+      "tentative": false,
       "provider": "SpaceX",
       "country": "",
       "pad": "Vandenberg SFB, CA, USA",
       "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
       "orbit": "極軌道",
       "timezone": "America/Los_Angeles",
-      "descriptionEn": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
-      "status": "TBC",
-      "descriptionJa": "USSF公式指定はTBD。\n\nアメリカ宇宙軍の機密ミッション。SB-AMTIプログラム向けのStarshield衛星のバッチを搭載している可能性がある。\n\nSpace Based Airborne Target Indicator Program（SB-AMTI）は、宇宙から航空目標を感知・追跡する継続的なグローバル能力の確立を通じて、Space Forceの能力をJoint Forceに向上させることを目指している。これは、敵対者が高度化した対接近・地域拒否（A2/AD）システムを開発するにつれて、移動する目標を追跡する上で困難が増している軍事航空プラットフォームを補完するものである。これらの低軌道衛星は、層状で高度に耐性のある追跡アーキテクチャの要件を満たす。"
+      "descriptionEn": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+      "status": "Go"
     },
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -116,6 +114,24 @@
       "descriptionJa": "中国の国有企業China Satellite Network Groupが運営するSatNet衛星群向けの低軌道通信衛星9機。\n\nこの衛星群は最終的に13000機の衛星で構成される予定である。"
     },
     {
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "rocket": "Falcon 9",
+      "mission": "USSF-xxx (\"R-8\")",
+      "date": "2026-12-16",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+      "status": "TBC"
+    },
+    {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "name": "Ariane 62 | Metop-SG B1",
       "rocket": "Ariane 6",
@@ -133,6 +149,24 @@
       "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
       "status": "Go",
       "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "rocket": "Falcon 9",
+      "mission": "Starlink Group 15-21",
+      "date": "2026-12-18",
+      "month": 12,
+      "time": "21:14",
+      "tentative": false,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "status": "Go"
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -171,25 +205,6 @@
       "descriptionEn": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
       "status": "TBD",
       "descriptionJa": "European Space AgencyのIRIDE地球観測衛星群の最初の専用打ち上げで、6つの衛星を搭載している。"
-    },
-    {
-      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-      "name": "Electron | BlackSky Gen-3 6",
-      "rocket": "Electron",
-      "mission": "BlackSky Gen-3 6",
-      "date": "2026-12-31",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "Rocket Lab",
-      "country": "NZ",
-      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "padDetail": "Unknown Pad",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Pacific/Auckland",
-      "descriptionEn": "BlackSky Gen-3 Earth-imaging satellites",
-      "status": "TBD",
-      "descriptionJa": "BlackSky Gen-3 地球観測衛星"
     },
     {
       "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
@@ -360,28 +375,19 @@
       "descriptionEn": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
       "status": "TBD",
       "descriptionJa": "Skyroot Aerospaceの Vikram-I ロケットの2回目の打ち上げ。\n\n搭載される2つのペイロード：\n- HEX20（インド）の NILA III 衛星（4U キューブサット）。OhmSpace（イタリア）の高温レジスタジェット/3Dプリント電気推進システムを試験し、高推力軌道操作を実行する\n- Skyrootの SCOPE 衛星（4U キューブサット）\n\nExolunchドイツがキューブサットデプロイヤーを提供する。"
-    },
-    {
-      "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
-      "name": "H3-30 | IGS Optical Diversification 1",
-      "rocket": "H3",
-      "mission": "IGS Optical Diversification 1",
-      "date": "2027-01-10",
-      "month": 1,
-      "time": "23:00",
-      "tentative": false,
-      "provider": "三菱重工業",
-      "country": "JP",
-      "pad": "Tanegashima Space Center, Japan",
-      "padDetail": "種子島宇宙センター 吉信射点",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Asia/Tokyo",
-      "descriptionEn": "The IGS Optical Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
-      "status": "Go",
-      "descriptionJa": "IGS Optical Diversification 1は日本の光学偵察衛星である。この衛星は内閣衛星情報センターによって運用されている。この衛星は日本の国防と市民の自然災害監視の両方に役立つ。"
     }
   ],
   "recent": [
+    {
+      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+      "rocket": "Falcon 9",
+      "mission": "OneWeb 21",
+      "date": "2026-12-07",
+      "country": "",
+      "provider": "SpaceX",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "rocket": "Falcon 9",
