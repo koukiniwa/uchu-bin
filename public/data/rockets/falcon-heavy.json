@@ -133,26 +133,6 @@
     }
   ],
   "articles": [],
-  "upcoming": [
-    {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Falcon Heavy | Griffin Mission One",
-      "rocket": "Falcon Heavy",
-      "mission": "Griffin Mission One",
-      "date": "2027-01-06",
-      "month": 1,
-      "time": null,
-      "tentative": true,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Kennedy Space Center, FL, USA",
-      "padDetail": "ケネディ宇宙センター LC-39A",
-      "orbit": "月軌道",
-      "timezone": "America/New_York",
-      "descriptionEn": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-      "status": "TBD",
-      "descriptionJa": "Astrobotic Griffin着陸機およびそのエンジンのデモンストレーション飛行であり、当初はNASA VIPER（Volatiles Investigating Polar Exploration Rover）ミッション向けに契約されていた。空いたペイロードスポットは、AstrolabのFLIP（FLEX Lunar Innovation Platform）月面ローバーのホストとなる。"
-    }
-  ],
-  "updated": "2026-12-06T22:26:26.994Z"
+  "upcoming": [],
+  "updated": "2026-12-09T01:22:39.812Z"
 }

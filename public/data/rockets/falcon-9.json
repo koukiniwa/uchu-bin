@@ -205,25 +205,6 @@
   "articles": [],
   "upcoming": [
     {
-      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "name": "Falcon 9 Block 5 | OneWeb 21",
-      "rocket": "Falcon 9",
-      "mission": "OneWeb 21",
-      "date": "2026-12-07",
-      "month": 12,
-      "time": "15:50",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "極軌道",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-      "status": "Go",
-      "descriptionJa": "OneWeb衛星コンステレーション用の32基の衛星のバッチ。個人消費者向けのグローバルインターネットブロードバンドサービスを提供することを目的としている。このコンステレーションは、各々約150 kgのマイクロ衛星約648基（このうち60基はスペア）で構成される予定であり、低軌道からKu帯で運用される。"
-    },
-    {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "Falcon 9 Block 5 | NROL-53",
       "rocket": "Falcon 9",
@@ -244,10 +225,29 @@
     },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "name": "Falcon 9 Block 5 | USSF-321",
       "rocket": "Falcon 9",
-      "mission": "USSF-xxx (\"TH-4\")",
+      "mission": "USSF-321",
       "date": "2026-12-13",
+      "month": 12,
+      "time": "00:20",
+      "tentative": false,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "極軌道",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+      "status": "Go",
+      "descriptionJa": "United States Space Forceの極秘任務で、SB-AMTIプログラム向けのStarshieldサテライトのバッチを搭載している可能性がある。\n\nSpace Based Airborne Target Indicator Program（SB-AMTI）は、宇宙からの気道目標を感知・追跡する継続的でグローバルな能力の確立を通じて、Space Forceの能力をJoint Forceに強化することを目指している。これは、敵対者がますます高度な対接近・領域拒否（A2/AD）システムを開発するにつれて、移動する目標を追跡することが難しくなっている軍の航空プラットフォームを補完するものである。これらのLow Earth orbitサテライトは、層状で高度にレジリエントな追跡アーキテクチャの要件を満たすであろう。"
+    },
+    {
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "rocket": "Falcon 9",
+      "mission": "USSF-xxx (\"R-8\")",
+      "date": "2026-12-16",
       "month": 12,
       "time": null,
       "tentative": true,
@@ -255,14 +255,14 @@
       "country": "",
       "pad": "Vandenberg SFB, CA, USA",
       "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "極軌道",
+      "orbit": "低軌道（LEO）",
       "timezone": "America/Los_Angeles",
-      "descriptionEn": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+      "descriptionEn": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
       "status": "TBC",
-      "descriptionJa": "USSF公式指定はTBD。\n\nアメリカ宇宙軍の機密ミッション。SB-AMTIプログラム向けのStarshield衛星のバッチを搭載している可能性がある。\n\nSpace Based Airborne Target Indicator Program（SB-AMTI）は、宇宙から航空目標を感知・追跡する継続的なグローバル能力の確立を通じて、Space Forceの能力をJoint Forceに向上させることを目指している。これは、敵対者が高度化した対接近・地域拒否（A2/AD）システムを開発するにつれて、移動する目標を追跡する上で困難が増している軍事航空プラットフォームを補完するものである。これらの低軌道衛星は、層状で高度に耐性のある追跡アーキテクチャの要件を満たす。"
+      "descriptionJa": "注記：USSF公式指定はTBD。\n\nUnited States Space Forceのための機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載。\n\nSpace Data Network Backbone（SDN Backbone）は、低軌道衛星コンステレーションの増殖型で、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で耐性のある高容量・低遅延のデータ輸送を提供する。SDN BackboneはSpace Development AgencyのTransport Layerと連携して機能し、高スループット・低遅延のデータバックホールを担当する。これらのシステムは、統一されたオープンアーキテクチャを形成して、現在および将来のDepartment of War任務に対して重要なデータ輸送を提供する。"
     }
   ],
-  "updated": "2026-12-06T22:25:21.170Z",
+  "updated": "2026-12-09T01:21:34.292Z",
   "_launches": [
     {
       "id": "153ef8ef-b12b-43f4-a4bf-05b225c0cd37",
