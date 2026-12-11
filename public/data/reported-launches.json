@@ -1,12 +1,6 @@
 {
   "launches": [
     {
-      "id": "b81156da-c0b8-46c8-aebd-8af8d2be83cd",
-      "name": "Electron | Happily Ever Faster (BlackSky Gen-3 5)",
-      "status": "Launch Successful",
-      "date": "2026-09-11T09:03:34.592Z"
-    },
-    {
       "id": "ad358a4d-c541-409b-9366-9c2f2da4aeb9",
       "name": "Falcon 9 Block 5 | O3b mPower 11-13",
       "status": "Launch in Flight",
@@ -425,6 +419,12 @@
       "name": "Long March 4B | Yaogan 56-22 to 27",
       "status": "Launch Successful",
       "date": "2026-12-10T04:29:23.624Z"
+    },
+    {
+      "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+      "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+      "status": "Go for Launch",
+      "date": "2026-12-11T10:34:16.431Z"
     }
   ]
 }
