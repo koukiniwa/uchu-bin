@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:34:38.054Z",
+  "updated": "2026-12-11T11:56:26.475Z",
   "launches": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -378,7 +378,8 @@
       "orbit": "低軌道（LEO）",
       "timezone": "Asia/Shanghai",
       "descriptionEn": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-      "status": "TBD"
+      "status": "TBD",
+      "descriptionJa": "CASC/SASTのLong March 12A ロケットの2回目のテスト打ち上げ。ペイロードのアイデンティティはまだ決定されていない。"
     }
   ],
   "recent": [
