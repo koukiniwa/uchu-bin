@@ -1,33 +1,14 @@
 {
-  "updated": "2026-12-11T11:56:26.475Z",
+  "updated": "2026-12-12T04:02:47.267Z",
   "launches": [
-    {
-      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-      "name": "Falcon 9 Block 5 | NROL-53",
-      "rocket": "Falcon 9",
-      "mission": "NROL-53",
-      "date": "2026-12-11",
-      "month": 12,
-      "time": "14:00",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "Unknown",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
-      "status": "Go",
-      "descriptionJa": "国防偵察局向けの機密ペイロード。打ち上げ方位角が逆行軌道への打ち上げを示していることから、次世代レーダー画像衛星と推測されている。"
-    },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "name": "Electron | BlackSky Gen-3 6",
       "rocket": "Electron",
       "mission": "BlackSky Gen-3 6",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "month": 12,
-      "time": "12:45",
+      "time": "12:15",
       "tentative": false,
       "provider": "Rocket Lab",
       "country": "NZ",
@@ -380,9 +361,36 @@
       "descriptionEn": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
       "status": "TBD",
       "descriptionJa": "CASC/SASTのLong March 12A ロケットの2回目のテスト打ち上げ。ペイロードのアイデンティティはまだ決定されていない。"
+    },
+    {
+      "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
+      "name": "Mir | Demo Flight",
+      "rocket": "Mir",
+      "mission": "Demo Flight",
+      "date": "2026-12-31",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "Agency for Defense Development",
+      "country": "KR",
+      "pad": "Sea Launch",
+      "padDetail": "ADD Offshore launch platform",
+      "orbit": "低軌道（LEO）",
+      "descriptionEn": "Note: Launch vehicle name is provisional.\r\n\r\nFirst orbital full version launch of the South Korean military small satellite launch vehicle, after 2 sub-orbital tests of individual stages on 30 March and 30 December 2022, and 1 orbital test flight without the 2nd stage on 4 December 2023. Details TBD.",
+      "status": "TBD"
     }
   ],
   "recent": [
+    {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "rocket": "Falcon 9",
+      "mission": "NROL-53",
+      "date": "2026-12-11",
+      "country": "",
+      "provider": "SpaceX",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
       "rocket": "Angara 1.2",
