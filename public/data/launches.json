@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:18:13.036Z",
+  "updated": "2026-12-12T21:41:30.764Z",
   "launches": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -98,22 +98,22 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "name": "Falcon 9 Block 5 | USSF-491",
       "rocket": "Falcon 9",
-      "mission": "USSF-xxx (\"R-8\")",
+      "mission": "USSF-491",
       "date": "2026-12-17",
       "month": 12,
-      "time": null,
-      "tentative": true,
+      "time": "02:21",
+      "tentative": false,
       "provider": "SpaceX",
       "country": "",
       "pad": "Vandenberg SFB, CA, USA",
       "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
       "orbit": "低軌道（LEO）",
       "timezone": "America/Los_Angeles",
-      "descriptionEn": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-      "status": "TBC",
-      "descriptionJa": "注記：USSF公式指定はTBD。\n\nUnited States Space Forceのための機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載。\n\nSpace Data Network Backbone（SDN Backbone）は、低軌道衛星コンステレーションの増殖型で、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で耐性のある高容量・低遅延のデータ輸送を提供する。SDN BackboneはSpace Development AgencyのTransport Layerと連携して機能し、高スループット・低遅延のデータバックホールを担当する。これらのシステムは、統一されたオープンアーキテクチャを形成して、現在および将来のDepartment of War任務に対して重要なデータ輸送を提供する。"
+      "descriptionEn": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+      "status": "Go",
+      "descriptionJa": "アメリカ宇宙軍の機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載している。\n\nSpace Data Network Backbone（SDN Backbone）は、拡散型LEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で回復力のある高容量かつ低遅延のデータ転送を提供する。SDN Backboneはspace Development Agency（SDA）のTransport Layerと並行して機能し、高スループット、低遅延のデータバックホールに対応する。これらのシステムは、現在および将来のDepartment of War任務に対して重要なデータ転送を提供するための統一されたオープンアーキテクチャを形成する。"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -230,6 +230,25 @@
       "descriptionJa": "European Space AgencyのIRIDE地球観測衛星群の最初の専用打ち上げで、6つの衛星を搭載している。"
     },
     {
+      "id": "e61d353c-db55-4a57-8184-0fab187231e6",
+      "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+      "rocket": "Falcon 9",
+      "mission": "Globalstar 2-R Mission 2 (x 9)",
+      "date": "2026-12-31",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "US",
+      "pad": "Cape Canaveral SFS, FL, USA",
+      "padDetail": "ケープカナベラル宇宙軍基地 SLC-40",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/New_York",
+      "descriptionEn": "The Globalstar global mobile communications network offers global, digital real time voice, data and fax services via its Low Earth Orbit satellite constellation. The constellation operates in a 1410 km orbit inclined at 52 degrees.\r\n\r\nIn early 2022, Globalstar contracted with MDA for the construction of 17 new 2nd generation refresh satellites to replenish the existing constellation. Rocket Lab is sub-contracted to build the satellites' buses and the launch dispensers.",
+      "status": "TBD",
+      "descriptionJa": "Globalstarグローバルモバイル通信ネットワークは、低軌道衛星コンスステレーションを介して、グローバルなデジタルリアルタイム音声、データおよびファックスサービスを提供しています。このコンスステレーションは1410 kmの軌道で52度の傾斜角で運用されています。\n\nGlobalstarはブランドの既存コンスステレーションを補充するために、第2世代リフレッシュ衛星17基の建設についてMDAと契約しました。Rocket Labは衛星バスと打ち上げディスペンサーの製造を下請契約しています。"
+    },
+    {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "rocket": "Starship",
@@ -266,25 +285,6 @@
       "descriptionEn": "BlackSky Gen-3 Earth-imaging satellites",
       "status": "TBD",
       "descriptionJa": "BlackSky Gen-3地球観測衛星"
-    },
-    {
-      "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-      "name": "Themis Demonstrator | T1H-1",
-      "rocket": "Themis Demonstrator",
-      "mission": "T1H-1",
-      "date": "2026-12-31",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "European Space Agency",
-      "country": "FR",
-      "pad": "Esrange Space Center",
-      "padDetail": "Launch Complex 3B",
-      "orbit": "弾道飛行",
-      "timezone": "Europe/Stockholm",
-      "descriptionEn": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
-      "status": "TBD",
-      "descriptionJa": "Themis demonstratorの最初の低高度ホップテスト。目標高度は最大100 m。"
     },
     {
       "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
