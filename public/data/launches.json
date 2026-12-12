@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:02:47.267Z",
+  "updated": "2026-12-12T05:18:13.036Z",
   "launches": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -377,7 +377,8 @@
       "padDetail": "ADD Offshore launch platform",
       "orbit": "低軌道（LEO）",
       "descriptionEn": "Note: Launch vehicle name is provisional.\r\n\r\nFirst orbital full version launch of the South Korean military small satellite launch vehicle, after 2 sub-orbital tests of individual stages on 30 March and 30 December 2022, and 1 orbital test flight without the 2nd stage on 4 December 2023. Details TBD.",
-      "status": "TBD"
+      "status": "TBD",
+      "descriptionJa": "注記：打ち上げ機体の名称は仮称です。\n\n韓国軍の小型衛星打ち上げ機体の初の軌道フル版打ち上げ。2022年3月30日と12月30日に個別段階の2回の準軌道試験、および2023年12月4日に第2段階なしでの1回の軌道試験飛行の後。詳細は未定。"
     }
   ],
   "recent": [
