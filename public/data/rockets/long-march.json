@@ -29,25 +29,6 @@
   "articles": [],
   "upcoming": [
     {
-      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-      "name": "Long March 4B | Unknown Payload",
-      "rocket": "Long March 4B",
-      "mission": "Unknown Payload",
-      "date": "2026-12-11",
-      "month": 12,
-      "time": "03:10",
-      "tentative": false,
-      "provider": "CASC（中国航天科技集団）",
-      "country": "CN",
-      "pad": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "padDetail": "Launch Complex 9",
-      "orbit": "Unknown",
-      "timezone": "Asia/Shanghai",
-      "descriptionEn": "Details TBD.",
-      "status": "Go",
-      "descriptionJa": "詳細は未定です。"
-    },
-    {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
       "name": "Long March 12 | SatNet LEO Group TBD?",
       "rocket": "Long March 12",
@@ -84,7 +65,26 @@
       "descriptionEn": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
       "status": "TBC",
       "descriptionJa": "中国の国有企業China Satellite Network Groupが運営するSatNet衛星群向けの低軌道通信衛星9機。\n\nこの衛星群は最終的に13000機の衛星で構成される予定である。"
+    },
+    {
+      "id": "8d2a11e2-51e3-4841-a616-d41589373025",
+      "name": "Long March 10A | Demo Flight",
+      "rocket": "Long March 10A",
+      "mission": "Demo Flight",
+      "date": "2026-12-31",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "CASC（中国航天科技集団）",
+      "country": "CN",
+      "pad": "Wenchang Space Launch Site, People's Republic of China",
+      "padDetail": "301",
+      "orbit": "Unknown",
+      "timezone": "Asia/Shanghai",
+      "descriptionEn": "First test launch of CASC/CALT’s Long March 10A rocket. Payload is expected to be a prototype of the Low Earth Orbit mission version of the Mengzhou crew spacecraft.",
+      "status": "TBD",
+      "descriptionJa": "CASC/CALTのLong March 10Aロケットの初号機試験打ち上げ。搭載物はMengzhou有人宇宙船の低軌道ミッション版のプロトタイプであると予想されている。"
     }
   ],
-  "updated": "2026-12-10T05:52:23.046Z"
+  "updated": "2026-12-13T06:05:38.431Z"
 }
