@@ -1,24 +1,6 @@
 {
   "launches": [
     {
-      "id": "ad358a4d-c541-409b-9366-9c2f2da4aeb9",
-      "name": "Falcon 9 Block 5 | O3b mPower 11-13",
-      "status": "Launch in Flight",
-      "date": "2026-09-13T21:04:08.466Z"
-    },
-    {
-      "id": "8effc13a-c658-4d2e-9f15-8dba4d7fe2dd",
-      "name": "Vega-C | Sentinel-3C & FLEX",
-      "status": "Launch Successful",
-      "date": "2026-09-15T06:34:31.951Z"
-    },
-    {
-      "id": "de446468-057f-4c9d-a6a1-af99c93b541e",
-      "name": "Zhuque-2E Block 2 | SpaceSail Polar Group #15",
-      "status": "Launch Successful",
-      "date": "2026-09-15T12:34:26.786Z"
-    },
-    {
       "id": "767f7827-53d8-4621-803b-f456a1e6b512",
       "name": "Gravity-1 | SpaceSail Polar Group #16",
       "status": "Launch Successful",
@@ -431,6 +413,12 @@
       "name": "Falcon 9 Block 5 | NROL-53",
       "status": "Launch Successful",
       "date": "2026-12-12T04:02:20.169Z"
+    },
+    {
+      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+      "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+      "status": "Launch Successful",
+      "date": "2026-12-14T14:46:55.706Z"
     }
   ]
 }
