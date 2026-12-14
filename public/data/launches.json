@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:47:23.159Z",
+  "updated": "2026-12-14T16:56:43.471Z",
   "launches": [
     {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
@@ -358,7 +358,8 @@
       "orbit": "弾道飛行",
       "timezone": "Asia/Shanghai",
       "descriptionEn": "First test launch of Deep Blue Aerospace’s Nebula-1 rocket.\r\n\r\nThe test flight profile is reported to be sub-orbital.",
-      "status": "TBD"
+      "status": "TBD",
+      "descriptionJa": "Deep Blue Aerospaceのアルテミス1ロケットの初期テスト打ち上げ。\n\nテスト飛行プロファイルは亜軌道であると報告されている。\n\n---\n\n申し訳ありません。訂正させていただきます：\n\nDeep Blue AerospaceのNebula-1ロケットの初期テスト打ち上げ。\n\nテスト飛行プロファイルは亜軌道であると報告されている。"
     },
     {
       "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
@@ -376,7 +377,8 @@
       "orbit": "低軌道（LEO）",
       "timezone": "Asia/Kolkata",
       "descriptionEn": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
-      "status": "TBD"
+      "status": "TBD",
+      "descriptionJa": "Skyroot AerospaceのVikram-I打ち上げ機の2度目の打ち上げ。\n\n搭載される2つのペイロード：\n- HEX20（India）のNILA III衛星（4U超小型衛星）。OhmSpace（Italy）の高温レジストジェット/3Dプリント電気推進システムを、高推力軌道機動用にテストする\n- Skyrootの独自のSCOPE衛星（4U超小型衛星）\n\nExolaunch（Germany）が超小型衛星デプロイヤーを提供する。"
     }
   ],
   "recent": [
