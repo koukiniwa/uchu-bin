@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-14T16:56:43.471Z",
+  "updated": "2026-12-15T13:12:36.271Z",
   "launches": [
-    {
-      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-      "name": "HASTE | Blizzard",
-      "rocket": "Electron",
-      "mission": "Blizzard",
-      "date": "2026-12-15",
-      "month": 12,
-      "time": "17:30",
-      "tentative": false,
-      "provider": "Rocket Lab",
-      "country": "US",
-      "pad": "Wallops Flight Facility, Virginia, USA",
-      "padDetail": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-      "orbit": "弾道飛行",
-      "timezone": "America/New_York",
-      "descriptionEn": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-      "status": "Go",
-      "descriptionJa": "Rocket Labの超音速加速器亜軌道試験Electron（HASTE）プログラムの下での亜軌道打ち上げ。詳細は未定。"
-    },
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
       "name": "Kinetica 1 | Unknown Payload",
@@ -38,6 +19,25 @@
       "descriptionEn": "Details TBD.",
       "status": "Go",
       "descriptionJa": "詳細は未定です。"
+    },
+    {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "name": "HASTE | Blizzard",
+      "rocket": "Electron",
+      "mission": "Blizzard",
+      "date": "2026-12-16",
+      "month": 12,
+      "time": "17:30",
+      "tentative": false,
+      "provider": "Rocket Lab",
+      "country": "US",
+      "pad": "Wallops Flight Facility, Virginia, USA",
+      "padDetail": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+      "orbit": "弾道飛行",
+      "timezone": "America/New_York",
+      "descriptionEn": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+      "status": "Go",
+      "descriptionJa": "Rocket Labの超音速加速器亜軌道試験Electron（HASTE）プログラムの下での亜軌道打ち上げ。詳細は未定。"
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -135,6 +135,25 @@
       "descriptionJa": "Starlink巨大衛星群用の27基の衛星バッチ。これはSpaceXの宇宙ベースのインターネット通信システムプロジェクトです。"
     },
     {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "rocket": "Starship",
+      "mission": "Starlink Group 31-3 (Starship Flight 16)",
+      "date": "2026-12-20",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "US",
+      "pad": "SpaceX Starbase, TX, USA",
+      "padDetail": "スターベース（テキサス州）",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Chicago",
+      "descriptionEn": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+      "status": "TBC",
+      "descriptionJa": "二段式Starship打ち上げロケットの16回目の試験飛行であり、Starship V3の5回目の飛行である。Starlink衛星（Starlink Group 31-3）を低軌道に配備するStarshipの3番目の飛行である。ブースターと機体の両方がStarbaseのパッド2の打ち上げサイトへキャッチで回収される予定である。\n\n機体は地球上空約275 kmの高度で飛行し、22時間以上かけて地球の周りを約14周する予定であり、パッドアームによるキャッチでテキサス州Starbaseの打ち上げパッドに戻ることを試みると予想される。\n\nフライト16でのブースターの主な目的は、成功した打ち上げ、上昇、段階分離、逆推進燃焼、および打ち上げサイトへの帰還キャッチを実行することである。これは全ハードウェア段階を完全に回収する軌道打ち上げロケットとなる可能性がある。\n\nStarshipは24基のStarlink V3衛星を軌道に投入し、これはネットワークの容量とユーザー速度を大幅に拡大することを目指している。各Starlink V3衛星はコンステレーションに1 Tbpsの容量を追加する。衛星3基はStarshipのヒートシールドをスキャンし、画像をオペレーターに送信するカメラスイートで改造されている。"
+    },
+    {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "name": "Long March 8A | SatNet LEO Group TBD?",
       "rocket": "Long March 8A",
@@ -179,17 +198,17 @@
       "mission": "IRIDE 1",
       "date": "2026-12-23",
       "month": 12,
-      "time": null,
-      "tentative": true,
+      "time": "09:44",
+      "tentative": false,
       "provider": "Avio S.p.A",
       "country": "FR",
       "pad": "Guiana Space Centre, French Guiana",
       "padDetail": "Ariane Launch Area 1 (ELV)",
       "orbit": "太陽同期軌道（SSO）",
       "timezone": "America/Cayenne",
-      "descriptionEn": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
-      "status": "TBC",
-      "descriptionJa": "European Space AgencyのIRIDE地球観測衛星群の最初の専用打ち上げで、6つの衛星を搭載している。"
+      "descriptionEn": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+      "status": "Go",
+      "descriptionJa": "European Space Agencyの専用の地球観測コンステレーション「IRIDE」の最初の打ち上げで、搭載されるのは6基のNimbus SAR衛星である。"
     },
     {
       "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -209,25 +228,6 @@
       "descriptionEn": "The Globalstar global mobile communications network offers global, digital real time voice, data and fax services via its Low Earth Orbit satellite constellation. The constellation operates in a 1410 km orbit inclined at 52 degrees.\r\n\r\nIn early 2022, Globalstar contracted with MDA for the construction of 17 new 2nd generation refresh satellites to replenish the existing constellation. Rocket Lab is sub-contracted to build the satellites' buses and the launch dispensers.",
       "status": "TBD",
       "descriptionJa": "Globalstarグローバルモバイル通信ネットワークは、低軌道衛星コンスステレーションを介して、グローバルなデジタルリアルタイム音声、データおよびファックスサービスを提供しています。このコンスステレーションは1410 kmの軌道で52度の傾斜角で運用されています。\n\nGlobalstarはブランドの既存コンスステレーションを補充するために、第2世代リフレッシュ衛星17基の建設についてMDAと契約しました。Rocket Labは衛星バスと打ち上げディスペンサーの製造を下請契約しています。"
-    },
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "rocket": "Starship",
-      "mission": "Starlink Group 31-3 (Starship Flight 16)",
-      "date": "2026-12-31",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "SpaceX Starbase, TX, USA",
-      "padDetail": "スターベース（テキサス州）",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Chicago",
-      "descriptionEn": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
-      "status": "TBD",
-      "descriptionJa": "2段式Starship打ち上げロケットの16回目の試験飛行、およびStarship V3の5回目の飛行。Starlink衛星（Starlink Group 31-3）を低軌道に投入するStarshipの3回目の飛行。"
     },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
