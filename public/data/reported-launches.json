@@ -1,18 +1,6 @@
 {
   "launches": [
     {
-      "id": "17c71937-dd80-406f-bb47-0c9ee9a24276",
-      "name": "Falcon 9 Block 5 | USSF-259",
-      "status": "Launch in Flight",
-      "date": "2026-09-17T10:19:51.672Z"
-    },
-    {
-      "id": "898f7df0-b6ce-4a5c-80b4-67e81842124e",
-      "name": "Long March 12 | SatNet LEO Group 25",
-      "status": "Launch Successful",
-      "date": "2026-09-17T15:14:32.389Z"
-    },
-    {
       "id": "ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb",
       "name": "Soyuz 2.1b/Fregat | Kosmos (Unknown Payload)",
       "status": "Launch Successful",
@@ -407,6 +395,12 @@
       "name": "Kinetica 1 | 2 satellites",
       "status": "Launch Successful",
       "date": "2026-12-16T05:48:14.986Z"
+    },
+    {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "name": "HASTE | Blizzard",
+      "status": "Launch in Flight",
+      "date": "2026-12-16T23:23:58.555Z"
     }
   ]
 }

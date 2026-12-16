@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:48:51.828Z",
+  "updated": "2026-12-16T23:24:26.990Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -8,7 +8,7 @@
       "mission": "USSF-491",
       "date": "2026-12-17",
       "month": 12,
-      "time": "02:25",
+      "time": "04:16",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
