@@ -35,18 +35,18 @@
       "mission": "IRIDE 1",
       "date": "2026-12-23",
       "month": 12,
-      "time": null,
-      "tentative": true,
+      "time": "09:44",
+      "tentative": false,
       "provider": "Avio S.p.A",
       "country": "FR",
       "pad": "Guiana Space Centre, French Guiana",
       "padDetail": "Ariane Launch Area 1 (ELV)",
-      "orbit": "太陽同期軌道（SSO）",
+      "orbit": "低軌道（LEO）",
       "timezone": "America/Cayenne",
-      "descriptionEn": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
-      "status": "TBD",
-      "descriptionJa": "European Space AgencyのIRIDE地球観測衛星群の最初の専用打ち上げで、6つの衛星を搭載している。"
+      "descriptionEn": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+      "status": "Go",
+      "descriptionJa": "European Space Agencyの専用の地球観測コンステレーション「IRIDE」の最初の打ち上げで、搭載されるのは6基のNimbus SAR衛星である。"
     }
   ],
-  "updated": "2026-12-13T06:07:26.792Z"
+  "updated": "2026-12-16T07:28:53.841Z"
 }
