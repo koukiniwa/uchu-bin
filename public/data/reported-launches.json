@@ -1,24 +1,6 @@
 {
   "launches": [
     {
-      "id": "767f7827-53d8-4621-803b-f456a1e6b512",
-      "name": "Gravity-1 | SpaceSail Polar Group #16",
-      "status": "Launch Successful",
-      "date": "2026-09-16T04:19:48.994Z"
-    },
-    {
-      "id": "d793ba47-faf5-4bab-a386-39a9ccc49c90",
-      "name": "Soyuz 2.1b | Progress MS-35 (96P)",
-      "status": "Launch Successful",
-      "date": "2026-09-16T18:21:23.934Z"
-    },
-    {
-      "id": "71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84",
-      "name": "Kuaizhou 11 | SpaceTY-51 & 52",
-      "status": "Launch Successful",
-      "date": "2026-09-17T05:11:41.729Z"
-    },
-    {
       "id": "17c71937-dd80-406f-bb47-0c9ee9a24276",
       "name": "Falcon 9 Block 5 | USSF-259",
       "status": "Launch in Flight",
@@ -419,6 +401,12 @@
       "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
       "status": "Launch Successful",
       "date": "2026-12-14T14:46:55.706Z"
+    },
+    {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "name": "Kinetica 1 | 2 satellites",
+      "status": "Launch Successful",
+      "date": "2026-12-16T05:48:14.986Z"
     }
   ]
 }
