@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-16T06:55:26.066Z",
+  "updated": "2026-12-16T17:48:51.828Z",
   "launches": [
-    {
-      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-      "name": "HASTE | Blizzard",
-      "rocket": "Electron",
-      "mission": "Blizzard",
-      "date": "2026-12-16",
-      "month": 12,
-      "time": "17:30",
-      "tentative": false,
-      "provider": "Rocket Lab",
-      "country": "US",
-      "pad": "Wallops Flight Facility, Virginia, USA",
-      "padDetail": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-      "orbit": "弾道飛行",
-      "timezone": "America/New_York",
-      "descriptionEn": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-      "status": "Go",
-      "descriptionJa": "Rocket Labの超音速加速器亜軌道試験Electron（HASTE）プログラムの下での亜軌道打ち上げ。詳細は未定。"
-    },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-491",
@@ -27,7 +8,7 @@
       "mission": "USSF-491",
       "date": "2026-12-17",
       "month": 12,
-      "time": "02:21",
+      "time": "02:25",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
@@ -379,9 +360,38 @@
       "descriptionEn": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
       "status": "Go",
       "descriptionJa": "IGS Optical Time Diversification 1は日本の光学偵察衛星である。この衛星はCabinet Satellite Information Centerによって運用されている。この衛星は日本の国防と民間の自然災害監視の両方に役立つ。\n\nTime Diversification シリーズには、特定の地域への再訪問時間を改善するための中軌道傾斜角LEO偵察衛星が含まれている。"
+    },
+    {
+      "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
+      "name": "Atlas V N22 | Starliner-1",
+      "rocket": "Atlas V N22",
+      "mission": "Starliner-1",
+      "date": "2027-01-14",
+      "month": 1,
+      "time": null,
+      "tentative": true,
+      "provider": "ULA（ユナイテッド・ローンチ・アライアンス）",
+      "country": "",
+      "pad": "Cape Canaveral SFS, FL, USA",
+      "padDetail": "ケープカナベラル宇宙軍基地 SLC-41",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/New_York",
+      "descriptionEn": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
+      "status": "TBD",
+      "descriptionJa": "Starliner-1はNASAの商業乗員計画の一環として、Starlinderの初の運用飛行であり、国際宇宙ステーションへのミッションである。2024年のCrew Flight Testミッション中にStarlinderのRCS姿勢制御システムの問題が発生したため、このミッションはNASAにより乗員を搭載しないように改定された。代わりに、軌道上の実験室に必要な貨物を配送し、Crew Flight Testミッション後に実装されたシステムアップグレードの機中検証を可能にする。"
     }
   ],
   "recent": [
+    {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "rocket": "Electron",
+      "mission": "Blizzard",
+      "date": "2026-12-16",
+      "country": "US",
+      "provider": "Rocket Lab",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
       "rocket": "Kinetica 1",
