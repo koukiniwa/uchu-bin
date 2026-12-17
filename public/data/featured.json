@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:43:18.393Z",
+  "updated": "2026-12-17T21:50:55.711Z",
   "featured": [
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -37,13 +37,13 @@
       "mission": "Starliner-1",
       "description": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped",
       "highlight": "ボーイングのスターライナー宇宙船にとって初の「運用フライト」となるはずだったが、2024年の有人テスト飛行で姿勢制御システムに深刻な問題が発覚し、NASAはやむなく無人での飛行に切り替えた。宇宙飛行士を乗せられないまま行われるこの飛行は、スターライナーの信頼回復をかけた正念場であり、商業有人輸送計画におけるボーイングの今後を左右する。改修したシステムが宇宙で本当に機能するかどうかが最大の焦点だ。",
-      "date": "2027-01-14",
+      "date": "2027-01-19",
       "time": null,
       "tentative": true,
       "provider": "United Launch Alliance",
       "country": "",
       "pad": "Cape Canaveral SFS, FL, USA",
-      "status": "TBD",
+      "status": "TBC",
       "orbit": "Low Earth Orbit"
     },
     {
