@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:28:14.481Z",
+  "updated": "2026-12-17T11:28:35.850Z",
   "launches": [
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -377,7 +377,8 @@
       "orbit": "太陽同期軌道（SSO）",
       "timezone": "Asia/Tokyo",
       "descriptionEn": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
-      "status": "Go"
+      "status": "Go",
+      "descriptionJa": "日本防衛省の低軌道および高軌道の物体のSpace Domain Awareness (SDA)観測のためのデモンストレーション衛星。"
     }
   ],
   "recent": [
