@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-17T04:51:37.244Z",
+  "updated": "2026-12-17T10:28:14.481Z",
   "launches": [
-    {
-      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "name": "Falcon 9 Block 5 | USSF-491",
-      "rocket": "Falcon 9",
-      "mission": "USSF-491",
-      "date": "2026-12-17",
-      "month": 12,
-      "time": "06:19",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-      "status": "Go",
-      "descriptionJa": "アメリカ宇宙軍の機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載している。\n\nSpace Data Network Backbone（SDN Backbone）は、拡散型LEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で回復力のある高容量かつ低遅延のデータ転送を提供する。SDN Backboneはspace Development Agency（SDA）のTransport Layerと並行して機能し、高スループット、低遅延のデータバックホールに対応する。これらのシステムは、現在および将来のDepartment of War任務に対して重要なデータ転送を提供するための統一されたオープンアーキテクチャを形成する。"
-    },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "name": "Ariane 62 | Metop-SG B1",
@@ -379,9 +360,37 @@
       "descriptionEn": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
       "status": "TBD",
       "descriptionJa": "Starliner-1はNASAの商業乗員計画の一環として、Starlinderの初の運用飛行であり、国際宇宙ステーションへのミッションである。2024年のCrew Flight Testミッション中にStarlinderのRCS姿勢制御システムの問題が発生したため、このミッションはNASAにより乗員を搭載しないように改定された。代わりに、軌道上の実験室に必要な貨物を配送し、Crew Flight Testミッション後に実装されたシステムアップグレードの機中検証を可能にする。"
+    },
+    {
+      "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+      "name": "KAIROS | JSDF SDA Demonstration satellite",
+      "rocket": "KAIROS",
+      "mission": "JSDF SDA Demonstration satellite",
+      "date": "2027-01-22",
+      "month": 1,
+      "time": "06:00",
+      "tentative": false,
+      "provider": "Space One",
+      "country": "JP",
+      "pad": "Spaceport Kii, Japan",
+      "padDetail": "Space One Launch Pad",
+      "orbit": "太陽同期軌道（SSO）",
+      "timezone": "Asia/Tokyo",
+      "descriptionEn": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
+      "status": "Go"
     }
   ],
   "recent": [
+    {
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "rocket": "Falcon 9",
+      "mission": "USSF-491",
+      "date": "2026-12-17",
+      "country": "",
+      "provider": "SpaceX",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
       "rocket": "Electron",
@@ -409,16 +418,6 @@
       "date": "2026-12-14",
       "country": "US",
       "provider": "Rocket Lab",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "rocket": "Long March 12",
-      "mission": "SatNet LEO Group 31",
-      "date": "2026-12-14",
-      "country": "CN",
-      "provider": "China Aerospace Science and Technology Corporation",
       "result": "success",
       "resultLabel": "成功"
     }
