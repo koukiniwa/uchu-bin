@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:20:48.864Z",
+  "updated": "2026-12-18T23:23:46.443Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -19,6 +19,25 @@
       "descriptionEn": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
       "status": "Go",
       "descriptionJa": "Amazon LeoはかつてProject Kuiperとして知られており、Amazon傘下のKuiper Systems LLCが管理するブロードバンドインターネットアクセスを提供するために設計された低軌道の巨大な衛星コンステレーションです。このコンステレーションは3,276個の衛星で構成される予定です。衛星は3つの軌道層に98個の軌道面に配置される予定であり、高度は590km、610km、630kmです。\n\nこのロケットは24個の衛星を軌道に運びます。"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "rocket": "Ariane 6",
+      "mission": "Metop-SG B1",
+      "date": "2026-12-20",
+      "month": 12,
+      "time": "00:36",
+      "tentative": false,
+      "provider": "Arianespace（アリアンスペース）",
+      "country": "FR",
+      "pad": "Guiana Space Centre, French Guiana",
+      "padDetail": "クールー宇宙センター ELA-4",
+      "orbit": "太陽同期軌道（SSO）",
+      "timezone": "America/Cayenne",
+      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
+      "status": "Go",
+      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
     },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -230,25 +249,6 @@
       "descriptionJa": "中国の国有企業China Satellite Network Groupが運営するSatNet衛星群向けの低軌道通信衛星9機。\n\nこの衛星群は最終的に13000機の衛星で構成される予定である。"
     },
     {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "rocket": "Ariane 6",
-      "mission": "Metop-SG B1",
-      "date": "2026-12-31",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "Arianespace（アリアンスペース）",
-      "country": "FR",
-      "pad": "Guiana Space Centre, French Guiana",
-      "padDetail": "クールー宇宙センター ELA-4",
-      "orbit": "太陽同期軌道（SSO）",
-      "timezone": "America/Cayenne",
-      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
-      "status": "TBD",
-      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
-    },
-    {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "name": "Electron | LOXSAT 1",
       "rocket": "Electron",
@@ -377,7 +377,8 @@
       "orbit": "太陽同期軌道（SSO）",
       "timezone": "Asia/Tokyo",
       "descriptionEn": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
-      "status": "Go"
+      "status": "Go",
+      "descriptionJa": "日本防衛省の低軌道および高軌道の物体のSpace Domain Awareness (SDA)観測のためのデモンストレーション衛星。"
     }
   ],
   "recent": [
