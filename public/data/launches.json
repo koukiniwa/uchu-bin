@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:49:19.814Z",
+  "updated": "2026-12-18T14:44:20.574Z",
   "launches": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -19,25 +19,6 @@
       "descriptionEn": "Details TBD.",
       "status": "Go",
       "descriptionJa": "詳細は未定です。"
-    },
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "rocket": "Ariane 6",
-      "mission": "Metop-SG B1",
-      "date": "2026-12-19",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "Arianespace（アリアンスペース）",
-      "country": "FR",
-      "pad": "Guiana Space Centre, French Guiana",
-      "padDetail": "クールー宇宙センター ELA-4",
-      "orbit": "太陽同期軌道（SSO）",
-      "timezone": "America/Cayenne",
-      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
-      "status": "TBC",
-      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -249,6 +230,25 @@
       "descriptionJa": "詳細は未定です。"
     },
     {
+      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+      "rocket": "Falcon 9",
+      "mission": "USSF-xxx (\"R-9\")",
+      "date": "2026-12-28",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+      "status": "TBC",
+      "descriptionJa": "United States Space Force向けの機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載している。\n\nSpace Data Network Backbone（SDN Backbone）は、増殖型LEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で復元力のある大容量で低遅延のデータ輸送を提供する。SDN Backboneはspace Development Agency（SDA）のTransport Layerと並行して機能し、高スループット、低遅延のデータバックホールを担当する。これらのシステムは、統一されたオープンアーキテクチャを形成し、現在および将来のDepartment of War任務に対して重要なデータ輸送を提供する。"
+    },
+    {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
       "name": "Long March 12 | SatNet LEO Group TBD?",
       "rocket": "Long March 12",
@@ -268,23 +268,23 @@
       "descriptionJa": "中国の国有企業China Satellite Network Groupが運営するSatNet衛星群向けの低軌道通信衛星9機。\n\nこの衛星群は最終的に13000機の衛星で構成される予定である。"
     },
     {
-      "id": "e61d353c-db55-4a57-8184-0fab187231e6",
-      "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
-      "rocket": "Falcon 9",
-      "mission": "Globalstar 2-R Mission 2 (x 9)",
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "rocket": "Ariane 6",
+      "mission": "Metop-SG B1",
       "date": "2026-12-31",
       "month": 12,
       "time": null,
       "tentative": true,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Cape Canaveral SFS, FL, USA",
-      "padDetail": "ケープカナベラル宇宙軍基地 SLC-40",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/New_York",
-      "descriptionEn": "The Globalstar global mobile communications network offers global, digital real time voice, data and fax services via its Low Earth Orbit satellite constellation. The constellation operates in a 1410 km orbit inclined at 52 degrees.\r\n\r\nIn early 2022, Globalstar contracted with MDA for the construction of 17 new 2nd generation refresh satellites to replenish the existing constellation. Rocket Lab is sub-contracted to build the satellites' buses and the launch dispensers.",
+      "provider": "Arianespace（アリアンスペース）",
+      "country": "FR",
+      "pad": "Guiana Space Centre, French Guiana",
+      "padDetail": "クールー宇宙センター ELA-4",
+      "orbit": "太陽同期軌道（SSO）",
+      "timezone": "America/Cayenne",
+      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
       "status": "TBD",
-      "descriptionJa": "Globalstarグローバルモバイル通信ネットワークは、低軌道衛星コンスステレーションを介して、グローバルなデジタルリアルタイム音声、データおよびファックスサービスを提供しています。このコンスステレーションは1410 kmの軌道で52度の傾斜角で運用されています。\n\nGlobalstarはブランドの既存コンスステレーションを補充するために、第2世代リフレッシュ衛星17基の建設についてMDAと契約しました。Rocket Labは衛星バスと打ち上げディスペンサーの製造を下請契約しています。"
+      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
     },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -343,23 +343,23 @@
       "descriptionJa": "注記：打ち上げ機体の名称は仮称です。\n\n韓国軍の小型衛星打ち上げ機体の初の軌道フル版打ち上げ。2022年3月30日と12月30日に個別段階の2回の準軌道試験、および2023年12月4日に第2段階なしでの1回の軌道試験飛行の後。詳細は未定。"
     },
     {
-      "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
-      "name": "Vikram-I | NILA III & SCOPE",
-      "rocket": "Vikram-I",
-      "mission": "NILA III & SCOPE",
-      "date": "2026-12-31",
-      "month": 12,
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "name": "Falcon 9 Block 5 | NROL-195",
+      "rocket": "Falcon 9",
+      "mission": "NROL-195",
+      "date": "2027-01-03",
+      "month": 1,
       "time": null,
       "tentative": true,
-      "provider": "Skyroot Aerospace",
-      "country": "IN",
-      "pad": "Satish Dhawan Space Centre, India",
-      "padDetail": "サティッシュ・ダワン宇宙センター 第1射点",
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
       "orbit": "低軌道（LEO）",
-      "timezone": "Asia/Kolkata",
-      "descriptionEn": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
-      "status": "TBD",
-      "descriptionJa": "Skyroot AerospaceのVikram-I打ち上げ機の2度目の打ち上げ。\n\n搭載される2つのペイロード：\n- HEX20（India）のNILA III衛星（4U超小型衛星）。OhmSpace（Italy）の高温レジストジェット/3Dプリント電気推進システムを、高推力軌道機動用にテストする\n- Skyrootの独自のSCOPE衛星（4U超小型衛星）\n\nExolaunch（Germany）が超小型衛星デプロイヤーを提供する。"
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+      "status": "TBC",
+      "descriptionJa": "SpaceXとNorthrop Grummanが国家偵察局向けに構築した偵察衛星コンステレーション用の17番目のバッチの衛星であり、画像処理および他の偵察能力を提供するために使用される。"
     },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
