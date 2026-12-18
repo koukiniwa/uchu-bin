@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-17T21:50:54.897Z",
+  "updated": "2026-12-18T01:15:32.016Z",
   "launches": [
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "rocket": "Ariane 6",
-      "mission": "Metop-SG B1",
-      "date": "2026-12-18",
-      "month": 12,
-      "time": "00:36",
-      "tentative": false,
-      "provider": "Arianespace（アリアンスペース）",
-      "country": "FR",
-      "pad": "Guiana Space Centre, French Guiana",
-      "padDetail": "クールー宇宙センター ELA-4",
-      "orbit": "太陽同期軌道（SSO）",
-      "timezone": "America/Cayenne",
-      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
-      "status": "Go",
-      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
-    },
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
       "name": "Long March 6A | Unknown Payload",
@@ -38,6 +19,25 @@
       "descriptionEn": "Details TBD.",
       "status": "Go",
       "descriptionJa": "詳細は未定です。"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "rocket": "Ariane 6",
+      "mission": "Metop-SG B1",
+      "date": "2026-12-19",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "Arianespace（アリアンスペース）",
+      "country": "FR",
+      "pad": "Guiana Space Centre, French Guiana",
+      "padDetail": "クールー宇宙センター ELA-4",
+      "orbit": "太陽同期軌道（SSO）",
+      "timezone": "America/Cayenne",
+      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
+      "status": "TBC",
+      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -63,9 +63,9 @@
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "rocket": "Falcon 9",
       "mission": "Starlink Group 15-21",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "month": 12,
-      "time": "16:35",
+      "time": "20:45",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
@@ -122,8 +122,8 @@
       "mission": "LOXSAT 1",
       "date": "2026-12-21",
       "month": 12,
-      "time": null,
-      "tentative": true,
+      "time": "01:45",
+      "tentative": false,
       "provider": "Rocket Lab",
       "country": "NZ",
       "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -131,7 +131,7 @@
       "orbit": "低軌道（LEO）",
       "timezone": "Pacific/Auckland",
       "descriptionEn": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-      "status": "TBC",
+      "status": "Go",
       "descriptionJa": "LOXSAT 1は、Eta Spaceが開発し、NASAのTipping Pointプログラムによってスポンサーされている、軌道上の完全な極低温酸素流体管理システムのデモンストレーション衛星である。\n\nこのシステムはRocket Lab Photon-LEO衛星バスに統合され、9ヶ月間にわたって軌道上で極低温流体管理に関する重要なデータを収集し、宇宙での極低温貯蔵と転送の能力を実証する。Eta Spaceは、このミッションで開発された技術を使用して、将来的に複数の顧客にサービスを提供することを目的とした、真の商業的デポを開発する計画である。"
     },
     {
@@ -268,6 +268,25 @@
       "descriptionJa": "Globalstarグローバルモバイル通信ネットワークは、低軌道衛星コンスステレーションを介して、グローバルなデジタルリアルタイム音声、データおよびファックスサービスを提供しています。このコンスステレーションは1410 kmの軌道で52度の傾斜角で運用されています。\n\nGlobalstarはブランドの既存コンスステレーションを補充するために、第2世代リフレッシュ衛星17基の建設についてMDAと契約しました。Rocket Labは衛星バスと打ち上げディスペンサーの製造を下請契約しています。"
     },
     {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "rocket": "Electron",
+      "mission": "BlackSky Gen-3 7",
+      "date": "2026-12-31",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "Rocket Lab",
+      "country": "NZ",
+      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "padDetail": "Unknown Pad",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Pacific/Auckland",
+      "descriptionEn": "BlackSky Gen-3 Earth-imaging satellites",
+      "status": "TBD",
+      "descriptionJa": "BlackSky Gen-3地球観測衛星"
+    },
+    {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
       "name": "Long March 12A | Flight 2",
       "rocket": "Long March 12A",
@@ -360,25 +379,6 @@
       "descriptionEn": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
       "status": "TBC",
       "descriptionJa": "Starliner-1はNASAの商業乗員計画の一環として、Starlinderの初の運用飛行であり、国際宇宙ステーションへのミッションである。2024年のCrew Flight Testミッション中にStarlinderのRCS姿勢制御システムの問題が発生したため、このミッションはNASAにより乗員を搭載しないように改定された。代わりに、軌道上の実験室に必要な貨物を配送し、Crew Flight Testミッション後に実装されたシステムアップグレードの機中検証を可能にする。"
-    },
-    {
-      "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
-      "name": "KAIROS | JSDF SDA Demonstration satellite",
-      "rocket": "KAIROS",
-      "mission": "JSDF SDA Demonstration satellite",
-      "date": "2027-01-22",
-      "month": 1,
-      "time": "06:00",
-      "tentative": false,
-      "provider": "Space One",
-      "country": "JP",
-      "pad": "Spaceport Kii, Japan",
-      "padDetail": "Space One Launch Pad",
-      "orbit": "太陽同期軌道（SSO）",
-      "timezone": "Asia/Tokyo",
-      "descriptionEn": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
-      "status": "Go",
-      "descriptionJa": "日本防衛省の低軌道および高軌道の物体のSpace Domain Awareness (SDA)観測のためのデモンストレーション衛星。"
     }
   ],
   "recent": [
