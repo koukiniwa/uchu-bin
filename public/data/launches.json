@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-18T14:44:20.574Z",
+  "updated": "2026-12-18T19:31:59.308Z",
   "launches": [
-    {
-      "id": "71b49ac5-941f-4804-9943-e9346877914a",
-      "name": "Long March 6A | Unknown Payload",
-      "rocket": "Long March 6A",
-      "mission": "Unknown Payload",
-      "date": "2026-12-18",
-      "month": 12,
-      "time": "17:10",
-      "tentative": false,
-      "provider": "CASC（中国航天科技集団）",
-      "country": "CN",
-      "pad": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "padDetail": "Launch Complex 9A",
-      "orbit": "Unknown",
-      "timezone": "Asia/Shanghai",
-      "descriptionEn": "Details TBD.",
-      "status": "Go",
-      "descriptionJa": "詳細は未定です。"
-    },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -135,25 +116,6 @@
       "descriptionJa": "LOXSAT 1は、Eta Spaceが開発し、NASAのTipping Pointプログラムによってスポンサーされている、軌道上の完全な極低温酸素流体管理システムのデモンストレーション衛星である。\n\nこのシステムはRocket Lab Photon-LEO衛星バスに統合され、9ヶ月間にわたって軌道上で極低温流体管理に関する重要なデータを収集し、宇宙での極低温貯蔵と転送の能力を実証する。Eta Spaceは、このミッションで開発された技術を使用して、将来的に複数の顧客にサービスを提供することを目的とした、真の商業的デポを開発する計画である。"
     },
     {
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "rocket": "Falcon 9",
-      "mission": "Starlink Group 15-19",
-      "date": "2026-12-22",
-      "month": 12,
-      "time": "20:16",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-      "status": "Go",
-      "descriptionJa": "Starlink巨大衛星群用の27基の衛星バッチ。これはSpaceXの宇宙ベースのインターネット通信システムプロジェクトです。"
-    },
-    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
       "rocket": "Vega-C",
@@ -171,6 +133,25 @@
       "descriptionEn": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
       "status": "Go",
       "descriptionJa": "European Space Agencyの専用の地球観測コンステレーション「IRIDE」の最初の打ち上げで、搭載されるのは6基のNimbus SAR衛星である。"
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "rocket": "Falcon 9",
+      "mission": "Starlink Group 15-19",
+      "date": "2026-12-23",
+      "month": 12,
+      "time": "20:02",
+      "tentative": false,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "status": "Go",
+      "descriptionJa": "Starlink巨大衛星群用の27基の衛星バッチ。これはSpaceXの宇宙ベースのインターネット通信システムプロジェクトです。"
     },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -379,9 +360,38 @@
       "descriptionEn": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
       "status": "Go",
       "descriptionJa": "IGS Optical Time Diversification 1は日本の光学偵察衛星である。この衛星はCabinet Satellite Information Centerによって運用されている。この衛星は日本の国防と民間の自然災害監視の両方に役立つ。\n\nTime Diversification シリーズには、特定の地域への再訪問時間を改善するための中軌道傾斜角LEO偵察衛星が含まれている。"
+    },
+    {
+      "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
+      "name": "Atlas V N22 | Starliner-1",
+      "rocket": "Atlas V N22",
+      "mission": "Starliner-1",
+      "date": "2027-01-19",
+      "month": 1,
+      "time": null,
+      "tentative": true,
+      "provider": "ULA（ユナイテッド・ローンチ・アライアンス）",
+      "country": "",
+      "pad": "Cape Canaveral SFS, FL, USA",
+      "padDetail": "ケープカナベラル宇宙軍基地 SLC-41",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/New_York",
+      "descriptionEn": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
+      "status": "TBC",
+      "descriptionJa": "Starliner-1は、NASAの商業乗員計画の一部として、International Space StationへのStarlinairの初の運用飛行である。2024年のCrew Flight Test任務中にStarlinairの宇宙船のRCS姿勢制御システムの問題により、NASAによってこの任務は乗員を輸送しないように再調整された。代わりに、軌道上の実験室に必要な貨物を配送し、Crew Flight Test任務後に実装されたシステムアップグレードの飛行中検証を可能にするであろう。"
     }
   ],
   "recent": [
+    {
+      "id": "71b49ac5-941f-4804-9943-e9346877914a",
+      "rocket": "Long March 6A",
+      "mission": "Yaogan 50-05",
+      "date": "2026-12-18",
+      "country": "CN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "rocket": "Falcon 9",
