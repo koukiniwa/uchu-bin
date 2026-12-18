@@ -205,25 +205,6 @@
   "articles": [],
   "upcoming": [
     {
-      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "name": "Falcon 9 Block 5 | USSF-491",
-      "rocket": "Falcon 9",
-      "mission": "USSF-491",
-      "date": "2026-12-17",
-      "month": 12,
-      "time": "02:21",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-      "status": "Go",
-      "descriptionJa": "アメリカ宇宙軍の機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載している。\n\nSpace Data Network Backbone（SDN Backbone）は、拡散型LEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で回復力のある高容量かつ低遅延のデータ転送を提供する。SDN Backboneはspace Development Agency（SDA）のTransport Layerと並行して機能し、高スループット、低遅延のデータバックホールに対応する。これらのシステムは、現在および将来のDepartment of War任務に対して重要なデータ転送を提供するための統一されたオープンアーキテクチャを形成する。"
-    },
-    {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "rocket": "Falcon 9",
@@ -247,9 +228,28 @@
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "rocket": "Falcon 9",
       "mission": "Starlink Group 15-21",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "month": 12,
-      "time": "16:35",
+      "time": "20:45",
+      "tentative": false,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "status": "Go",
+      "descriptionJa": "Starlink巨大衛星群用の27基の衛星バッチ。これはSpaceXの宇宙ベースのインターネット通信システムプロジェクトです。"
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "rocket": "Falcon 9",
+      "mission": "Starlink Group 15-19",
+      "date": "2026-12-23",
+      "month": 12,
+      "time": "20:02",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
@@ -262,7 +262,7 @@
       "descriptionJa": "Starlink巨大衛星群用の27基の衛星バッチ。これはSpaceXの宇宙ベースのインターネット通信システムプロジェクトです。"
     }
   ],
-  "updated": "2026-12-15T12:07:10.338Z",
+  "updated": "2026-12-18T19:53:51.550Z",
   "_launches": [
     {
       "id": "153ef8ef-b12b-43f4-a4bf-05b225c0cd37",

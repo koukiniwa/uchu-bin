@@ -107,8 +107,28 @@
     }
   ],
   "articles": [],
-  "upcoming": [],
-  "updated": "2026-12-15T12:11:33.011Z",
+  "upcoming": [
+    {
+      "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
+      "name": "H3-30 | IGS Optical Time Diversification 1",
+      "rocket": "H3",
+      "mission": "IGS Optical Time Diversification 1",
+      "date": "2027-01-10",
+      "month": 1,
+      "time": "23:00",
+      "tentative": false,
+      "provider": "三菱重工業",
+      "country": "JP",
+      "pad": "Tanegashima Space Center, Japan",
+      "padDetail": "種子島宇宙センター 吉信射点",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Asia/Tokyo",
+      "descriptionEn": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
+      "status": "Go",
+      "descriptionJa": "IGS Optical Time Diversification 1は日本の光学偵察衛星である。この衛星はCabinet Satellite Information Centerによって運用されている。この衛星は日本の国防と民間の自然災害監視の両方に役立つ。\n\nTime Diversification シリーズには、特定の地域への再訪問時間を改善するための中軌道傾斜角LEO偵察衛星が含まれている。"
+    }
+  ],
+  "updated": "2026-12-18T19:58:16.249Z",
   "_launches": [
     {
       "id": "b89ab080-66c3-4831-85a9-38d85da71d30",

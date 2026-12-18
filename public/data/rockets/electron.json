@@ -175,23 +175,23 @@
   "articles": [],
   "upcoming": [
     {
-      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-      "name": "HASTE | Blizzard",
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOXSAT 1",
       "rocket": "Electron",
-      "mission": "Blizzard",
-      "date": "2026-12-15",
+      "mission": "LOXSAT 1",
+      "date": "2026-12-22",
       "month": 12,
-      "time": "17:30",
+      "time": "01:45",
       "tentative": false,
       "provider": "Rocket Lab",
-      "country": "US",
-      "pad": "Wallops Flight Facility, Virginia, USA",
-      "padDetail": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-      "orbit": "弾道飛行",
-      "timezone": "America/New_York",
-      "descriptionEn": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+      "country": "NZ",
+      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "padDetail": "Unknown Pad",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Pacific/Auckland",
+      "descriptionEn": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
       "status": "Go",
-      "descriptionJa": "Rocket Labの超音速加速器亜軌道試験Electron（HASTE）プログラムの下での亜軌道打ち上げ。詳細は未定。"
+      "descriptionJa": "LOXSAT 1は、Eta Spaceが開発し、NASAのTipping Pointプログラムによってスポンサーされている、軌道上の完全な極低温酸素流体管理システムのデモンストレーション衛星である。\n\nこのシステムはRocket Lab Photon-LEO衛星バスに統合され、9ヶ月間にわたって軌道上で極低温流体管理に関する重要なデータを収集し、宇宙での極低温貯蔵と転送の能力を実証する。Eta Spaceは、このミッションで開発された技術を使用して、将来的に複数の顧客にサービスを提供することを目的とした、真の商業的デポを開発する計画である。"
     },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -213,7 +213,7 @@
       "descriptionJa": "BlackSky Gen-3地球観測衛星"
     }
   ],
-  "updated": "2026-12-15T12:10:27.242Z",
+  "updated": "2026-12-18T19:57:10.247Z",
   "_launches": [
     {
       "id": "9f5a4cb6-63f9-47e1-9512-b468bae2a8e6",
