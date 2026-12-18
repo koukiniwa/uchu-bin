@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:31:59.308Z",
+  "updated": "2026-12-18T22:20:48.864Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -95,25 +95,6 @@
       "descriptionEn": "Details TBD.",
       "status": "Go",
       "descriptionJa": "詳細は未定です。"
-    },
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "name": "Electron | LOXSAT 1",
-      "rocket": "Electron",
-      "mission": "LOXSAT 1",
-      "date": "2026-12-22",
-      "month": 12,
-      "time": "01:45",
-      "tentative": false,
-      "provider": "Rocket Lab",
-      "country": "NZ",
-      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "padDetail": "Unknown Pad",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Pacific/Auckland",
-      "descriptionEn": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-      "status": "Go",
-      "descriptionJa": "LOXSAT 1は、Eta Spaceが開発し、NASAのTipping Pointプログラムによってスポンサーされている、軌道上の完全な極低温酸素流体管理システムのデモンストレーション衛星である。\n\nこのシステムはRocket Lab Photon-LEO衛星バスに統合され、9ヶ月間にわたって軌道上で極低温流体管理に関する重要なデータを収集し、宇宙での極低温貯蔵と転送の能力を実証する。Eta Spaceは、このミッションで開発された技術を使用して、将来的に複数の顧客にサービスを提供することを目的とした、真の商業的デポを開発する計画である。"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -212,13 +193,13 @@
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+      "name": "Falcon 9 Block 5 | USSF-494",
       "rocket": "Falcon 9",
-      "mission": "USSF-xxx (\"R-9\")",
+      "mission": "USSF-494",
       "date": "2026-12-28",
       "month": 12,
-      "time": null,
-      "tentative": true,
+      "time": "01:48",
+      "tentative": false,
       "provider": "SpaceX",
       "country": "",
       "pad": "Vandenberg SFB, CA, USA",
@@ -226,7 +207,7 @@
       "orbit": "低軌道（LEO）",
       "timezone": "America/Los_Angeles",
       "descriptionEn": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-      "status": "TBC",
+      "status": "Go",
       "descriptionJa": "United States Space Force向けの機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載している。\n\nSpace Data Network Backbone（SDN Backbone）は、増殖型LEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で復元力のある大容量で低遅延のデータ輸送を提供する。SDN Backboneはspace Development Agency（SDA）のTransport Layerと並行して機能し、高スループット、低遅延のデータバックホールを担当する。これらのシステムは、統一されたオープンアーキテクチャを形成し、現在および将来のDepartment of War任務に対して重要なデータ輸送を提供する。"
     },
     {
@@ -268,10 +249,10 @@
       "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
     },
     {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOXSAT 1",
       "rocket": "Electron",
-      "mission": "BlackSky Gen-3 7",
+      "mission": "LOXSAT 1",
       "date": "2026-12-31",
       "month": 12,
       "time": null,
@@ -282,9 +263,9 @@
       "padDetail": "Unknown Pad",
       "orbit": "低軌道（LEO）",
       "timezone": "Pacific/Auckland",
-      "descriptionEn": "BlackSky Gen-3 Earth-imaging satellites",
+      "descriptionEn": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
       "status": "TBD",
-      "descriptionJa": "BlackSky Gen-3地球観測衛星"
+      "descriptionJa": "LOXSAT 1は、Eta Spaceが開発し、NASAのTipping Pointプログラムによってスポンサーされている、軌道上の完全な極低温酸素流体管理システムのデモンストレーション衛星である。\n\nこのシステムはRocket Lab Photon-LEO衛星バスに統合され、9ヶ月間にわたって軌道上で極低温流体管理に関する重要なデータを収集し、宇宙での極低温貯蔵と転送の能力を実証する。Eta Spaceは、このミッションで開発された技術を使用して、将来的に複数の顧客にサービスを提供することを目的とした、真の商業的デポを開発する計画である。"
     },
     {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
@@ -379,6 +360,24 @@
       "descriptionEn": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
       "status": "TBC",
       "descriptionJa": "Starliner-1は、NASAの商業乗員計画の一部として、International Space StationへのStarlinairの初の運用飛行である。2024年のCrew Flight Test任務中にStarlinairの宇宙船のRCS姿勢制御システムの問題により、NASAによってこの任務は乗員を輸送しないように再調整された。代わりに、軌道上の実験室に必要な貨物を配送し、Crew Flight Test任務後に実装されたシステムアップグレードの飛行中検証を可能にするであろう。"
+    },
+    {
+      "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+      "name": "KAIROS | JSDF SDA Demonstration satellite",
+      "rocket": "KAIROS",
+      "mission": "JSDF SDA Demonstration satellite",
+      "date": "2027-01-22",
+      "month": 1,
+      "time": "06:00",
+      "tentative": false,
+      "provider": "Space One",
+      "country": "JP",
+      "pad": "Spaceport Kii, Japan",
+      "padDetail": "Space One Launch Pad",
+      "orbit": "太陽同期軌道（SSO）",
+      "timezone": "Asia/Tokyo",
+      "descriptionEn": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
+      "status": "Go"
     }
   ],
   "recent": [

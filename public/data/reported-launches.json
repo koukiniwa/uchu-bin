@@ -1,24 +1,6 @@
 {
   "launches": [
     {
-      "id": "ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb",
-      "name": "Soyuz 2.1b/Fregat | Kosmos (Unknown Payload)",
-      "status": "Launch Successful",
-      "date": "2026-09-18T10:57:26.799Z"
-    },
-    {
-      "id": "f4c720ce-0cfd-43e6-b8dd-00273073bc01",
-      "name": "Electron | Owl By The Dozen (StriX Launch 12)",
-      "status": "Launch in Flight",
-      "date": "2026-09-19T08:56:25.277Z"
-    },
-    {
-      "id": "a527b585-f01f-4ecc-9230-711dcef72ef1",
-      "name": "Long March 2D | PIESAT-2 13-16",
-      "status": "Launch Successful",
-      "date": "2026-09-19T13:01:25.724Z"
-    },
-    {
       "id": "d1471f9d-e9d0-4146-8e97-90863e48bfc8",
       "name": "Falcon 9 Block 5 | Starlink Group 15-27",
       "status": "Launch Successful",
@@ -407,6 +389,12 @@
       "name": "Falcon 9 Block 5 | USSF-491",
       "status": "Launch Successful",
       "date": "2026-12-17T10:27:39.466Z"
+    },
+    {
+      "id": "71b49ac5-941f-4804-9943-e9346877914a",
+      "name": "Long March 6A | Yaogan 50-05",
+      "status": "Launch Successful",
+      "date": "2026-12-18T22:20:21.609Z"
     }
   ]
 }
