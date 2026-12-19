@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:23:46.443Z",
+  "updated": "2026-12-19T04:05:46.564Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -409,16 +409,6 @@
       "date": "2026-12-16",
       "country": "US",
       "provider": "Rocket Lab",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-      "rocket": "Kinetica 1",
-      "mission": "2 satellites",
-      "date": "2026-12-16",
-      "country": "CN",
-      "provider": "CAS Space",
       "result": "success",
       "resultLabel": "成功"
     }
