@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-19T10:29:47.121Z",
+  "updated": "2026-12-19T13:59:06.357Z",
   "launches": [
-    {
-      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "rocket": "Falcon 9",
-      "mission": "Amazon Leo (LF-04)",
-      "date": "2026-12-19",
-      "month": 12,
-      "time": "11:18",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Cape Canaveral SFS, FL, USA",
-      "padDetail": "ケープカナベラル宇宙軍基地 SLC-40",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/New_York",
-      "descriptionEn": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
-      "status": "Go",
-      "descriptionJa": "Amazon LeoはかつてProject Kuiperとして知られており、Amazon傘下のKuiper Systems LLCが管理するブロードバンドインターネットアクセスを提供するために設計された低軌道の巨大な衛星コンステレーションです。このコンステレーションは3,276個の衛星で構成される予定です。衛星は3つの軌道層に98個の軌道面に配置される予定であり、高度は590km、610km、630kmです。\n\nこのロケットは24個の衛星を軌道に運びます。"
-    },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "name": "Ariane 62 | Metop-SG B1",
@@ -379,9 +360,37 @@
       "descriptionEn": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
       "status": "Go",
       "descriptionJa": "日本防衛省の低軌道および高軌道の物体のSpace Domain Awareness (SDA)観測のためのデモンストレーション衛星。"
+    },
+    {
+      "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
+      "name": "Electron | Aspera",
+      "rocket": "Electron",
+      "mission": "Aspera",
+      "date": "2027-01-29",
+      "month": 1,
+      "time": null,
+      "tentative": true,
+      "provider": "Rocket Lab",
+      "country": "NZ",
+      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "padDetail": "Unknown Pad",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Pacific/Auckland",
+      "descriptionEn": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
+      "status": "TBD"
     }
   ],
   "recent": [
+    {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "rocket": "Falcon 9",
+      "mission": "Amazon Leo (LF-04)",
+      "date": "2026-12-19",
+      "country": "US",
+      "provider": "SpaceX",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
       "rocket": "Long March 6A",
