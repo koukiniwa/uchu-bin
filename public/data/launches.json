@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-20T19:06:20.846Z",
+  "updated": "2026-12-20T23:06:51.488Z",
   "launches": [
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "rocket": "Starship",
-      "mission": "Starlink Group 31-3 (Starship Flight 16)",
-      "date": "2026-12-20",
-      "month": 12,
-      "time": "21:01",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "SpaceX Starbase, TX, USA",
-      "padDetail": "スターベース（テキサス州）",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Chicago",
-      "descriptionEn": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
-      "status": "Go",
-      "descriptionJa": "二段式Starship打ち上げロケットの16回目の試験飛行であり、Starship V3の5回目の飛行である。Starlink衛星（Starlink Group 31-3）を低軌道に配備するStarshipの3番目の飛行である。ブースターと機体の両方がStarbaseのパッド2の打ち上げサイトへキャッチで回収される予定である。\n\n機体は地球上空約275 kmの高度で飛行し、22時間以上かけて地球の周りを約14周する予定であり、パッドアームによるキャッチでテキサス州Starbaseの打ち上げパッドに戻ることを試みると予想される。\n\nフライト16でのブースターの主な目的は、成功した打ち上げ、上昇、段階分離、逆推進燃焼、および打ち上げサイトへの帰還キャッチを実行することである。これは全ハードウェア段階を完全に回収する軌道打ち上げロケットとなる可能性がある。\n\nStarshipは24基のStarlink V3衛星を軌道に投入し、これはネットワークの容量とユーザー速度を大幅に拡大することを目指している。各Starlink V3衛星はコンステレーションに1 Tbpsの容量を追加する。衛星3基はStarshipのヒートシールドをスキャンし、画像をオペレーターに送信するカメラスイートで改造されている。"
-    },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "name": "Long March 8A | SatNet LEO Group TBD?",
@@ -57,6 +38,25 @@
       "descriptionEn": "Details TBD.",
       "status": "Go",
       "descriptionJa": "詳細は未定です。"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "rocket": "Starship",
+      "mission": "Starlink Group 31-3 (Starship Flight 16)",
+      "date": "2026-12-21",
+      "month": 12,
+      "time": "21:00",
+      "tentative": false,
+      "provider": "SpaceX",
+      "country": "US",
+      "pad": "SpaceX Starbase, TX, USA",
+      "padDetail": "スターベース（テキサス州）",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Chicago",
+      "descriptionEn": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+      "status": "Go",
+      "descriptionJa": "二段式Starship打ち上げロケットの16回目の試験飛行であり、Starship V3の5回目の飛行である。Starlink衛星（Starlink Group 31-3）を低軌道に配備するStarshipの3番目の飛行である。ブースターと機体の両方がStarbaseのパッド2の打ち上げサイトへキャッチで回収される予定である。\n\n機体は地球上空約275 kmの高度で飛行し、22時間以上かけて地球の周りを約14周する予定であり、パッドアームによるキャッチでテキサス州Starbaseの打ち上げパッドに戻ることを試みると予想される。\n\nフライト16でのブースターの主な目的は、成功した打ち上げ、上昇、段階分離、逆推進燃焼、および打ち上げサイトへの帰還キャッチを実行することである。これは全ハードウェア段階を完全に回収する軌道打ち上げロケットとなる可能性がある。\n\nStarshipは24基のStarlink V3衛星を軌道に投入し、これはネットワークの容量とユーザー速度を大幅に拡大することを目指している。各Starlink V3衛星はコンステレーションに1 Tbpsの容量を追加する。衛星3基はStarshipのヒートシールドをスキャンし、画像をオペレーターに送信するカメラスイートで改造されている。"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
