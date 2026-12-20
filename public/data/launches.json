@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-19T22:49:08.792Z",
+  "updated": "2026-12-20T01:43:10.646Z",
   "launches": [
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "rocket": "Ariane 6",
-      "mission": "Metop-SG B1",
-      "date": "2026-12-20",
-      "month": 12,
-      "time": "00:36",
-      "tentative": false,
-      "provider": "Arianespace（アリアンスペース）",
-      "country": "FR",
-      "pad": "Guiana Space Centre, French Guiana",
-      "padDetail": "クールー宇宙センター ELA-4",
-      "orbit": "太陽同期軌道（SSO）",
-      "timezone": "America/Cayenne",
-      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
-      "status": "Go",
-      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -95,6 +76,25 @@
       "descriptionEn": "Details TBD.",
       "status": "Go",
       "descriptionJa": "詳細は未定です。"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "rocket": "Ariane 6",
+      "mission": "Metop-SG B1",
+      "date": "2026-12-22",
+      "month": 12,
+      "time": "00:36",
+      "tentative": false,
+      "provider": "Arianespace（アリアンスペース）",
+      "country": "FR",
+      "pad": "Guiana Space Centre, French Guiana",
+      "padDetail": "クールー宇宙センター ELA-4",
+      "orbit": "太陽同期軌道（SSO）",
+      "timezone": "America/Cayenne",
+      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
+      "status": "Go",
+      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
     },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
