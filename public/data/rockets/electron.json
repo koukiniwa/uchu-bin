@@ -176,10 +176,10 @@
   "upcoming": [
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "name": "Electron | LOXSAT 1",
+      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
       "rocket": "Electron",
-      "mission": "LOXSAT 1",
-      "date": "2026-12-22",
+      "mission": "LOX'd & Loaded (LOXSAT 1)",
+      "date": "2026-12-23",
       "month": 12,
       "time": "01:45",
       "tentative": false,
@@ -210,10 +210,29 @@
       "timezone": "Pacific/Auckland",
       "descriptionEn": "BlackSky Gen-3 Earth-imaging satellites",
       "status": "TBD",
-      "descriptionJa": "BlackSky Gen-3地球観測衛星"
+      "descriptionJa": "BlackSky Gen-3の地球観測衛星"
+    },
+    {
+      "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
+      "name": "Electron | Aspera",
+      "rocket": "Electron",
+      "mission": "Aspera",
+      "date": "2027-01-29",
+      "month": 1,
+      "time": null,
+      "tentative": true,
+      "provider": "Rocket Lab",
+      "country": "NZ",
+      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "padDetail": "Unknown Pad",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Pacific/Auckland",
+      "descriptionEn": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
+      "status": "TBD",
+      "descriptionJa": "Asperaは紫外線望遠鏡を搭載しており、星と惑星の誕生に寄与していると考えられている、銀河間媒質の高温ガスを調査する。Asperaは、これらの紫外線光のシグネチャを収集し、マッピングする初のNASA天体物理学ミッションとなり、宇宙における星、惑星、および生命の起源のより深い理解を解き明かす可能性がある。"
     }
   ],
-  "updated": "2026-12-18T19:57:10.247Z",
+  "updated": "2026-12-21T22:44:48.256Z",
   "_launches": [
     {
       "id": "9f5a4cb6-63f9-47e1-9512-b468bae2a8e6",
