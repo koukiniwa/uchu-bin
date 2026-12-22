@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:48:56.622Z",
+  "updated": "2026-12-22T11:02:17.939Z",
   "launches": [
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -136,22 +136,22 @@
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Unknown Payload",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
       "rocket": "Smart Dragon 3",
-      "mission": "Unknown Payload",
+      "mission": "Geely Constellation Group 07?",
       "date": "2026-12-27",
       "month": 12,
-      "time": null,
-      "tentative": true,
+      "time": "00:50",
+      "tentative": false,
       "provider": "China Rocket Co. Ltd.",
       "country": "CN",
       "pad": "Haiyang Oriental Spaceport",
-      "padDetail": "Rizhao offshore launch location",
-      "orbit": "Unknown",
+      "padDetail": "Haiyang offshore launch location",
+      "orbit": "低軌道（LEO）",
       "timezone": "Asia/Shanghai",
-      "descriptionEn": "Details TBD.",
-      "status": "TBC",
-      "descriptionJa": "詳細は未定です。"
+      "descriptionEn": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+      "status": "Go",
+      "descriptionJa": "中国の自動車メーカーGeely Automotiveのための12個のLEO通信衛星で、自動運転・車間通信サービスのテスト用。また海洋観測用のペイロードも搭載している。"
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
