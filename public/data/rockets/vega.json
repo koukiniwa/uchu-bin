@@ -33,10 +33,10 @@
       "name": "Vega-C | IRIDE 1",
       "rocket": "Vega-C",
       "mission": "IRIDE 1",
-      "date": "2026-12-23",
+      "date": "2026-12-31",
       "month": 12,
-      "time": "09:44",
-      "tentative": false,
+      "time": null,
+      "tentative": true,
       "provider": "Avio S.p.A",
       "country": "FR",
       "pad": "Guiana Space Centre, French Guiana",
@@ -44,9 +44,9 @@
       "orbit": "低軌道（LEO）",
       "timezone": "America/Cayenne",
       "descriptionEn": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-      "status": "Go",
+      "status": "TBD",
       "descriptionJa": "European Space Agencyの専用の地球観測コンステレーション「IRIDE」の最初の打ち上げで、搭載されるのは6基のNimbus SAR衛星である。"
     }
   ],
-  "updated": "2026-12-19T19:15:26.801Z"
+  "updated": "2026-12-22T20:58:59.239Z"
 }
