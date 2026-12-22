@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-22T18:50:08.334Z",
+  "updated": "2026-12-22T23:29:46.971Z",
   "launches": [
-    {
-      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "rocket": "Soyuz 2",
-      "mission": "Kosmos (EKS 7/Tundra 7?)",
-      "date": "2026-12-22",
-      "month": 12,
-      "time": "21:00",
-      "tentative": false,
-      "provider": "Russian Space Forces",
-      "country": "RU",
-      "pad": "Plesetsk Cosmodrome, Russian Federation",
-      "padDetail": "Unknown Pad",
-      "orbit": "楕円軌道",
-      "timezone": "Europe/Moscow",
-      "descriptionEn": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-      "status": "Go",
-      "descriptionJa": "ペイロード識別は極めて不確実であり、打ち上げ投棄区域の位置に基づいており、確認予定中である。\n\nTundraまたはEKS（統一宇宙システムを意味する）衛星シリーズは、ロシアの次世代早期警戒衛星である。"
-    },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -27,12 +8,12 @@
       "mission": "LOX'd & Loaded (LOXSAT 1)",
       "date": "2026-12-23",
       "month": 12,
-      "time": "01:45",
+      "time": "04:45",
       "tentative": false,
       "provider": "Rocket Lab",
-      "country": "NZ",
+      "country": "US",
       "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "padDetail": "Unknown Pad",
+      "padDetail": "Rocket Lab Launch Complex 1B",
       "orbit": "低軌道（LEO）",
       "timezone": "Pacific/Auckland",
       "descriptionEn": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
@@ -192,25 +173,6 @@
       "descriptionJa": "Starlink巨大衛星群用の27基の衛星バッチ。これはSpaceXの宇宙ベースのインターネット通信システムプロジェクトです。"
     },
     {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "rocket": "Ariane 6",
-      "mission": "Metop-SG B1",
-      "date": "2026-12-31",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "Arianespace（アリアンスペース）",
-      "country": "FR",
-      "pad": "Guiana Space Centre, French Guiana",
-      "padDetail": "クールー宇宙センター ELA-4",
-      "orbit": "太陽同期軌道（SSO）",
-      "timezone": "America/Cayenne",
-      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
-      "status": "TBD",
-      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
-    },
-    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
       "rocket": "Vega-C",
@@ -344,6 +306,25 @@
       "descriptionJa": "Asperaは紫外線望遠鏡を搭載しており、星と惑星の誕生に寄与していると考えられている、銀河間媒質の高温ガスを調査する。Asperaは、これらの紫外線光のシグネチャを収集し、マッピングする初のNASA天体物理学ミッションとなり、宇宙における星、惑星、および生命の起源のより深い理解を解き明かす可能性がある。"
     },
     {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "rocket": "Ariane 6",
+      "mission": "Metop-SG B1",
+      "date": "2027-01-31",
+      "month": 1,
+      "time": null,
+      "tentative": true,
+      "provider": "Arianespace（アリアンスペース）",
+      "country": "FR",
+      "pad": "Guiana Space Centre, French Guiana",
+      "padDetail": "クールー宇宙センター ELA-4",
+      "orbit": "太陽同期軌道（SSO）",
+      "timezone": "America/Cayenne",
+      "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
+      "status": "TBD",
+      "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
+    },
+    {
       "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
       "name": "Falcon Heavy | Griffin Mission One",
       "rocket": "Falcon Heavy",
@@ -380,9 +361,37 @@
       "descriptionEn": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
       "status": "TBD",
       "descriptionJa": "複数の衛星のライドシェア打ち上げ。OrbitAID Aerospaceの軌道上燃料補給実証衛星AayulSAT-1Aを含む。その他のペイロードのアイデンティティは未定。"
+    },
+    {
+      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+      "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+      "rocket": "Starship",
+      "mission": "Starlink Group 30-1 (Starship Flight 17)",
+      "date": "2027-01-31",
+      "month": 1,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "US",
+      "pad": "Kennedy Space Center, FL, USA",
+      "padDetail": "Launch Complex 39A Starship Pad",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/New_York",
+      "descriptionEn": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.",
+      "status": "TBD"
     }
   ],
   "recent": [
+    {
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "rocket": "Soyuz 2",
+      "mission": "Kosmos (EKS 7/Tundra 7?)",
+      "date": "2026-12-22",
+      "country": "RU",
+      "provider": "Russian Space Forces",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "rocket": "Starship",
