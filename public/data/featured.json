@@ -1,21 +1,6 @@
 {
-  "updated": "2026-12-22T18:50:09.016Z",
+  "updated": "2026-12-22T23:41:39.092Z",
   "featured": [
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "rocket": "Starship",
-      "mission": "Starlink Group 31-3 (Starship Flight 16)",
-      "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nTh",
-      "highlight": "史上最大のロケット「スターシップ」が16回目の飛行に挑む今回のミッションでは、ブースターと宇宙船の両方を発射台で「キャッチ」して回収するという前代未聞の離れ業が再び試みられます。さらに今回は約275kmの高度で地球を14周以上・22時間以上飛行するという長期ミッションとなり、実用的な宇宙船としての能力が本格的に試されます。スターリンク衛星の展開も行われることで、テスト機から「実働ロケット」への進化を印象づける節目の飛行として世界中から注目されています。",
-      "date": "2026-12-21",
-      "time": "21:13",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "SpaceX Starbase, TX, USA",
-      "status": "Deployed",
-      "orbit": "Low Earth Orbit"
-    },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
       "rocket": "H3",
