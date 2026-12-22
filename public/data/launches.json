@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:58:09.397Z",
+  "updated": "2026-12-22T03:03:43.891Z",
   "launches": [
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -76,6 +76,25 @@
       "descriptionEn": "Details TBD.",
       "status": "Go",
       "descriptionJa": "詳細は未定です。"
+    },
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "rocket": "Electron",
+      "mission": "BlackSky Gen-3 7",
+      "date": "2026-12-26",
+      "month": 12,
+      "time": null,
+      "tentative": true,
+      "provider": "Rocket Lab",
+      "country": "NZ",
+      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "padDetail": "Unknown Pad",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Pacific/Auckland",
+      "descriptionEn": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+      "status": "TBC",
+      "descriptionJa": "BlackSky Gen-3高解像度地球観測衛星の7番目。"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -190,25 +209,6 @@
       "descriptionEn": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "status": "Go",
       "descriptionJa": "Starlink巨大衛星群用の27基の衛星バッチ。これはSpaceXの宇宙ベースのインターネット通信システムプロジェクトです。"
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "rocket": "Electron",
-      "mission": "BlackSky Gen-3 7",
-      "date": "2026-12-31",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "Rocket Lab",
-      "country": "NZ",
-      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "padDetail": "Unknown Pad",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Pacific/Auckland",
-      "descriptionEn": "BlackSky Gen-3 Earth-imaging satellites",
-      "status": "TBD",
-      "descriptionJa": "BlackSky Gen-3の地球観測衛星"
     },
     {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
