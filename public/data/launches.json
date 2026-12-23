@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:41:38.383Z",
+  "updated": "2026-12-23T04:59:08.644Z",
   "launches": [
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -8,7 +8,7 @@
       "mission": "LOX'd & Loaded (LOXSAT 1)",
       "date": "2026-12-23",
       "month": 12,
-      "time": "04:45",
+      "time": "05:16",
       "tentative": false,
       "provider": "Rocket Lab",
       "country": "US",
