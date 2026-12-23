@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-23T19:29:18.916Z",
+  "updated": "2026-12-23T23:58:42.388Z",
   "launches": [
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "rocket": "Falcon 9",
-      "mission": "Starlink Group 15-21",
-      "date": "2026-12-23",
-      "month": 12,
-      "time": "22:49",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-      "status": "Go",
-      "descriptionJa": "Starlink巨大衛星群用の27基の衛星バッチ。これはSpaceXの宇宙ベースのインターネット通信システムプロジェクトです。"
-    },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
       "name": "Long March 2C | Unknown Payload",
@@ -40,25 +21,6 @@
       "descriptionJa": "詳細は未定です。"
     },
     {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "rocket": "Electron",
-      "mission": "BlackSky Gen-3 7",
-      "date": "2026-12-26",
-      "month": 12,
-      "time": null,
-      "tentative": true,
-      "provider": "Rocket Lab",
-      "country": "NZ",
-      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "padDetail": "Unknown Pad",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Pacific/Auckland",
-      "descriptionEn": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-      "status": "TBC",
-      "descriptionJa": "BlackSky Gen-3高解像度地球観測衛星の7番目。"
-    },
-    {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "name": "Long March 4B | Unknown Payload",
       "rocket": "Long March 4B",
@@ -76,6 +38,25 @@
       "descriptionEn": "Details TBD.",
       "status": "Go",
       "descriptionJa": "詳細は未定です。"
+    },
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "rocket": "Electron",
+      "mission": "BlackSky Gen-3 7",
+      "date": "2026-12-26",
+      "month": 12,
+      "time": "12:45",
+      "tentative": false,
+      "provider": "Rocket Lab",
+      "country": "NZ",
+      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "padDetail": "Unknown Pad",
+      "orbit": "低軌道（LEO）",
+      "timezone": "Pacific/Auckland",
+      "descriptionEn": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+      "status": "Go",
+      "descriptionJa": "BlackSky Gen-3高解像度地球観測衛星の7番目。"
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -380,9 +361,38 @@
       "descriptionEn": "First flight of Astra Space's second generation small satellite launch vehicle.",
       "status": "TBD",
       "descriptionJa": "Astra Spaceの第2世代小型衛星打ち上げ機の初飛行。"
+    },
+    {
+      "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
+      "name": "Epsilon S | Demo Flight",
+      "rocket": "Epsilon S",
+      "mission": "Demo Flight",
+      "date": "2027-02-01",
+      "month": 2,
+      "time": "03:30",
+      "tentative": false,
+      "provider": "JAXA（宇宙航空研究開発機構）",
+      "country": "JP",
+      "pad": "Uchinoura Space Center, Japan",
+      "padDetail": "内之浦宇宙空間観測所",
+      "orbit": "太陽同期軌道（SSO）",
+      "timezone": "Asia/Tokyo",
+      "descriptionEn": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
+      "status": "Go",
+      "descriptionJa": "Epsilon S打ち上げ機のデモンストレーション飛行。SLRの軌道を正確に追跡するためのレーザー反射鏡を備えた受動衛星で構成される軌道検証ペイロードであるSatellite Laser Ranging（SLR）ペイロードを搭載する。"
     }
   ],
   "recent": [
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "rocket": "Falcon 9",
+      "mission": "Starlink Group 15-21",
+      "date": "2026-12-23",
+      "country": "",
+      "provider": "SpaceX",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "rocket": "Electron",
