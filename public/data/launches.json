@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:19:09.476Z",
+  "updated": "2026-12-23T12:07:44.882Z",
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -378,7 +378,8 @@
       "orbit": "低軌道（LEO）",
       "timezone": "America/New_York",
       "descriptionEn": "First flight of Astra Space's second generation small satellite launch vehicle.",
-      "status": "TBD"
+      "status": "TBD",
+      "descriptionJa": "Astra Spaceの第2世代小型衛星打ち上げ機の初飛行。"
     }
   ],
   "recent": [
