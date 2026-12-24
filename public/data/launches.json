@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:48:34.341Z",
+  "updated": "2026-12-24T23:56:30.843Z",
   "launches": [
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -400,16 +400,6 @@
       "date": "2026-12-23",
       "country": "US",
       "provider": "Rocket Lab",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "rocket": "Starship",
-      "mission": "Starlink Group 31-3 (Starship Flight 16)",
-      "date": "2026-12-21",
-      "country": "US",
-      "provider": "SpaceX",
       "result": "success",
       "resultLabel": "成功"
     }
