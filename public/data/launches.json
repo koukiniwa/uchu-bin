@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-24T13:21:24.312Z",
+  "updated": "2026-12-24T17:54:45.383Z",
   "launches": [
-    {
-      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-      "name": "Long March 2C | Unknown Payload",
-      "rocket": "Long March 2C",
-      "mission": "Unknown Payload",
-      "date": "2026-12-24",
-      "month": 12,
-      "time": "14:25",
-      "tentative": false,
-      "provider": "CASC（中国航天科技集団）",
-      "country": "CN",
-      "pad": "Xichang Satellite Launch Center, People's Republic of China",
-      "padDetail": "Launch Complex 3 (LC-3/LA-1)",
-      "orbit": "Unknown",
-      "timezone": "Asia/Shanghai",
-      "descriptionEn": "Details TBD.",
-      "status": "Go",
-      "descriptionJa": "詳細は未定です。"
-    },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "name": "Long March 4B | Unknown Payload",
@@ -97,25 +78,6 @@
       "descriptionJa": "中国の自動車メーカーGeely Automotiveのための12個のLEO通信衛星で、自動運転・車間通信サービスのテスト用。また海洋観測用のペイロードも搭載している。"
     },
     {
-      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "name": "Falcon 9 Block 5 | USSF-494",
-      "rocket": "Falcon 9",
-      "mission": "USSF-494",
-      "date": "2026-12-28",
-      "month": 12,
-      "time": "01:48",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-      "status": "Go",
-      "descriptionJa": "United States Space Force向けの機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載している。\n\nSpace Data Network Backbone（SDN Backbone）は、増殖型LEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で復元力のある大容量で低遅延のデータ輸送を提供する。SDN Backboneはspace Development Agency（SDA）のTransport Layerと並行して機能し、高スループット、低遅延のデータバックホールを担当する。これらのシステムは、統一されたオープンアーキテクチャを形成し、現在および将来のDepartment of War任務に対して重要なデータ輸送を提供する。"
-    },
-    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
       "rocket": "Vega-C",
@@ -133,6 +95,25 @@
       "descriptionEn": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
       "status": "Go",
       "descriptionJa": "European Space Agencyの専用の地球観測コンステレーション「IRIDE」の最初の打ち上げで、搭載されるのは6基のNimbus SAR衛星である。"
+    },
+    {
+      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "rocket": "Falcon 9",
+      "mission": "USSF-494",
+      "date": "2026-12-30",
+      "month": 12,
+      "time": "01:20",
+      "tentative": false,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+      "status": "Go",
+      "descriptionJa": "United States Space Force向けの機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載している。\n\nSpace Data Network Backbone（SDN Backbone）は、増殖型LEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で復元力のある大容量で低遅延のデータ輸送を提供する。SDN Backboneはspace Development Agency（SDA）のTransport Layerと並行して機能し、高スループット、低遅延のデータバックホールを担当する。これらのシステムは、統一されたオープンアーキテクチャを形成し、現在および将来のDepartment of War任務に対して重要なデータ輸送を提供する。"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -380,9 +361,37 @@
       "descriptionEn": "First flight of Astra Space's second generation small satellite launch vehicle.",
       "status": "TBD",
       "descriptionJa": "Astra Spaceの第2世代小型衛星打ち上げ機の初飛行。"
+    },
+    {
+      "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
+      "name": "Epsilon S | Demo Flight",
+      "rocket": "Epsilon S",
+      "mission": "Demo Flight",
+      "date": "2027-02-01",
+      "month": 2,
+      "time": "03:30",
+      "tentative": false,
+      "provider": "JAXA（宇宙航空研究開発機構）",
+      "country": "JP",
+      "pad": "Uchinoura Space Center, Japan",
+      "padDetail": "内之浦宇宙空間観測所",
+      "orbit": "太陽同期軌道（SSO）",
+      "timezone": "Asia/Tokyo",
+      "descriptionEn": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
+      "status": "Go"
     }
   ],
   "recent": [
+    {
+      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+      "rocket": "Long March 2C",
+      "mission": "Yaogan 51-01 to 03",
+      "date": "2026-12-24",
+      "country": "CN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "rocket": "Electron",
