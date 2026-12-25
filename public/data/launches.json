@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:13:21.470Z",
+  "updated": "2026-12-25T23:43:38.617Z",
   "launches": [
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -27,7 +27,7 @@
       "mission": "Starlink Group 15-21",
       "date": "2026-12-26",
       "month": 12,
-      "time": "19:18",
+      "time": "20:00",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
