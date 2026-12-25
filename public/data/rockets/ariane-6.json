@@ -33,8 +33,8 @@
       "name": "Ariane 62 | Metop-SG B1",
       "rocket": "Ariane 6",
       "mission": "Metop-SG B1",
-      "date": "2026-12-31",
-      "month": 12,
+      "date": "2027-01-31",
+      "month": 1,
       "time": null,
       "tentative": true,
       "provider": "Arianespace（アリアンスペース）",
@@ -48,5 +48,5 @@
       "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
     }
   ],
-  "updated": "2026-12-22T20:55:41.572Z"
+  "updated": "2026-12-25T20:44:03.138Z"
 }

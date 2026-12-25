@@ -29,25 +29,6 @@
   "articles": [],
   "upcoming": [
     {
-      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-      "name": "Long March 2C | Unknown Payload",
-      "rocket": "Long March 2C",
-      "mission": "Unknown Payload",
-      "date": "2026-12-24",
-      "month": 12,
-      "time": "14:25",
-      "tentative": false,
-      "provider": "CASC（中国航天科技集団）",
-      "country": "CN",
-      "pad": "Xichang Satellite Launch Center, People's Republic of China",
-      "padDetail": "Launch Complex 3 (LC-3/LA-1)",
-      "orbit": "Unknown",
-      "timezone": "Asia/Shanghai",
-      "descriptionEn": "Details TBD.",
-      "status": "Go",
-      "descriptionJa": "詳細は未定です。"
-    },
-    {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "name": "Long March 4B | Unknown Payload",
       "rocket": "Long March 4B",
@@ -71,8 +52,8 @@
       "name": "Long March 12 | SatNet LEO Group TBD?",
       "rocket": "Long March 12",
       "mission": "SatNet LEO Group TBD?",
-      "date": "2026-12-28",
-      "month": 12,
+      "date": "2027-01-16",
+      "month": 1,
       "time": null,
       "tentative": true,
       "provider": "CASC（中国航天科技集団）",
@@ -86,5 +67,5 @@
       "descriptionJa": "中国の国有企業China Satellite Network Groupが運営するSatNet衛星群向けの低軌道通信衛星9機。\n\nこの衛星群は最終的に13000機の衛星で構成される予定である。"
     }
   ],
-  "updated": "2026-12-22T20:57:53.487Z"
+  "updated": "2026-12-25T20:46:14.715Z"
 }
