@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:09:54.116Z",
+  "updated": "2026-12-26T17:24:45.748Z",
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -359,7 +359,8 @@
       "orbit": "静止遷移軌道（GTO）",
       "timezone": "Asia/Tokyo",
       "descriptionEn": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
-      "status": "Go"
+      "status": "Go",
+      "descriptionJa": "Japan Self-Defense Forces (JSDF)のための専用の宇宙領域認識(SDA)衛星で、軌道上の他の宇宙機を監視するもので、JAXAとの協力で開発された。"
     },
     {
       "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
@@ -377,7 +378,8 @@
       "orbit": "中軌道（MEO）",
       "timezone": "America/Cayenne",
       "descriptionEn": "Payload consists of two satellites for Europe's Galileo navigation system.",
-      "status": "TBD"
+      "status": "TBD",
+      "descriptionJa": "ペイロードはEuropeのGalileo航法システム用の2つの衛星で構成されている。"
     }
   ],
   "recent": [
