@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:24:45.748Z",
+  "updated": "2026-12-26T21:27:59.330Z",
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -8,7 +8,7 @@
       "mission": "Starlink Group 15-21",
       "date": "2026-12-26",
       "month": 12,
-      "time": "20:07",
+      "time": "22:13",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
@@ -396,7 +396,7 @@
     {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
       "rocket": "Soyuz 2",
-      "mission": "Kosmos (EKS 7/Tundra 7?)",
+      "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
       "date": "2026-12-26",
       "country": "RU",
       "provider": "Russian Space Forces",
