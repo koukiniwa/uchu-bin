@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-26T11:29:18.171Z",
+  "updated": "2026-12-26T16:09:54.116Z",
   "launches": [
-    {
-      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "name": "Long March 4B | Unknown Payload",
-      "rocket": "Long March 4B",
-      "mission": "Unknown Payload",
-      "date": "2026-12-26",
-      "month": 12,
-      "time": "11:40",
-      "tentative": false,
-      "provider": "CASC（中国航天科技集団）",
-      "country": "CN",
-      "pad": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "padDetail": "Launch Area 94 (SLS-2 / 603)",
-      "orbit": "Unknown",
-      "timezone": "Asia/Shanghai",
-      "descriptionEn": "Details TBD.",
-      "status": "Go",
-      "descriptionJa": "詳細は未定です。"
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -27,7 +8,7 @@
       "mission": "Starlink Group 15-21",
       "date": "2026-12-26",
       "month": 12,
-      "time": "20:00",
+      "time": "20:07",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
@@ -268,25 +249,6 @@
       "descriptionJa": "Amazon Leoは、以前Project Kuiperとして知られていた、Amazonの子会社であるKuiper Systems LLCによって管理されるブロードバンドインターネットアクセスを提供するために設計された低軌道の衛星メガコンステレーションです。このコンステレーションは3,276個の衛星で構成される予定です。衛星は3つの軌道層の98個の軌道面に配置される予定であり、高度590km、610km、630kmにあります。"
     },
     {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Falcon Heavy | Griffin Mission One",
-      "rocket": "Falcon Heavy",
-      "mission": "Griffin Mission One",
-      "date": "2027-01-31",
-      "month": 1,
-      "time": null,
-      "tentative": true,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Kennedy Space Center, FL, USA",
-      "padDetail": "ケネディ宇宙センター LC-39A",
-      "orbit": "月軌道",
-      "timezone": "America/New_York",
-      "descriptionEn": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-      "status": "TBD",
-      "descriptionJa": "Astrobotic Griffinランダーとそのエンジンのデモンストレーション飛行であり、当初はNASA VIPER（Volatiles Investigating Polar Exploration Rover）ミッション向けに契約されていた。空いたペイロードスポットは、AstrolabのFLIP（FLEX Lunar Innovation Platform）月面ローバーがホストする。"
-    },
-    {
       "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
       "name": "SSLV | AayulSAT-1A & others",
       "rocket": "SSLV",
@@ -380,9 +342,55 @@
       "descriptionEn": "QuickSounder is the first satellite mission of the Near Earth Orbit Network (NEON) program of the National Oceanic and Atmospheric Administration (NOAA), which aims to replace the current Joint Polar Satellite System (JPSS) series of polar orbit weather satellites. This pathfinder mission will demonstrate NOAA's ability to launch a small satellite within 3 years, flying a refurbished Advanced Technology Microwave Sounder (ATMS) instrument to polar orbit.",
       "status": "TBD",
       "descriptionJa": "QuickSounderはNOAAのNear Earth Orbit Network (NEON)プログラムの最初の衛星ミッションであり、現在のJoint Polar Satellite System (JPSS)シリーズの極軌道気象衛星に代わることを目指しています。このパスファインダーミッションは、改修されたAdvanced Technology Microwave Sounder (ATMS)機器を極軌道に搭載して、NOAAが3年以内に小型衛星を打ち上げる能力を実証します。"
+    },
+    {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "name": "H3-22 | JSDF SDA satellite",
+      "rocket": "H3",
+      "mission": "JSDF SDA satellite",
+      "date": "2027-02-27",
+      "month": 2,
+      "time": "06:50",
+      "tentative": false,
+      "provider": "三菱重工業",
+      "country": "JP",
+      "pad": "Tanegashima Space Center, Japan",
+      "padDetail": "種子島宇宙センター 吉信射点",
+      "orbit": "静止遷移軌道（GTO）",
+      "timezone": "Asia/Tokyo",
+      "descriptionEn": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+      "status": "Go"
+    },
+    {
+      "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+      "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+      "rocket": "Ariane 6",
+      "mission": "Galileo L15 (FOC FM28 & FM31)",
+      "date": "2027-02-28",
+      "month": 2,
+      "time": null,
+      "tentative": true,
+      "provider": "Arianespace（アリアンスペース）",
+      "country": "FR",
+      "pad": "Guiana Space Centre, French Guiana",
+      "padDetail": "クールー宇宙センター ELA-4",
+      "orbit": "中軌道（MEO）",
+      "timezone": "America/Cayenne",
+      "descriptionEn": "Payload consists of two satellites for Europe's Galileo navigation system.",
+      "status": "TBD"
     }
   ],
   "recent": [
+    {
+      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+      "rocket": "Long March 4B",
+      "mission": "Yaogan 56-04 to 09",
+      "date": "2026-12-26",
+      "country": "CN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
       "rocket": "Soyuz 2",

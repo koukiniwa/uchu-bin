@@ -1,18 +1,6 @@
 {
   "launches": [
     {
-      "id": "9e24bef7-c44b-4fdc-ba52-68545ce9457e",
-      "name": "Electron | Owlright, Owlright, Owlright (StriX Launch 13)",
-      "status": "Launch Successful",
-      "date": "2026-09-26T05:20:54.328Z"
-    },
-    {
-      "id": "7330d83b-c478-426c-8859-f9e3a335876d",
-      "name": "Falcon 9 Block 5 | USSF-385",
-      "status": "Launch Successful",
-      "date": "2026-09-26T18:27:42.734Z"
-    },
-    {
       "id": "7d1afb26-6f9c-429b-9ccf-29012fd1e519",
       "name": "Starship | Starlink Group 31-1 (Starship Flight 14)",
       "status": "Launch in Flight",
@@ -413,6 +401,12 @@
       "name": "Long March 2C | Yaogan 51-01 to 03",
       "status": "Launch Successful",
       "date": "2026-12-24T17:54:25.622Z"
+    },
+    {
+      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+      "name": "Long March 4B | Yaogan 56-04 to 09",
+      "status": "Launch Successful",
+      "date": "2026-12-26T16:09:28.683Z"
     }
   ]
 }
