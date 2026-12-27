@@ -126,9 +126,28 @@
       "descriptionEn": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
       "status": "Go",
       "descriptionJa": "IGS Optical Time Diversification 1は日本の光学偵察衛星である。この衛星はCabinet Satellite Information Centerによって運用されている。この衛星は日本の国防と民間の自然災害監視の両方に役立つ。\n\nTime Diversification シリーズには、特定の地域への再訪問時間を改善するための中軌道傾斜角LEO偵察衛星が含まれている。"
+    },
+    {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "name": "H3-22 | JSDF SDA satellite",
+      "rocket": "H3",
+      "mission": "JSDF SDA satellite",
+      "date": "2027-02-27",
+      "month": 2,
+      "time": "06:50",
+      "tentative": false,
+      "provider": "三菱重工業",
+      "country": "JP",
+      "pad": "Tanegashima Space Center, Japan",
+      "padDetail": "種子島宇宙センター 吉信射点",
+      "orbit": "静止遷移軌道（GTO）",
+      "timezone": "Asia/Tokyo",
+      "descriptionEn": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+      "status": "Go",
+      "descriptionJa": "Japan Self-Defense Forces (JSDF)のための専用の宇宙領域認識(SDA)衛星で、軌道上の他の宇宙機を監視するもので、JAXAとの協力で開発された。"
     }
   ],
-  "updated": "2026-12-24T20:50:04.501Z",
+  "updated": "2026-12-27T19:59:14.304Z",
   "_launches": [
     {
       "id": "b89ab080-66c3-4831-85a9-38d85da71d30",
