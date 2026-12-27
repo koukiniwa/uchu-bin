@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-27T08:18:06.933Z",
+  "updated": "2026-12-27T15:54:22.856Z",
   "launches": [
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "rocket": "Electron",
-      "mission": "BlackSky Gen-3 7",
-      "date": "2026-12-27",
-      "month": 12,
-      "time": "12:15",
-      "tentative": false,
-      "provider": "Rocket Lab",
-      "country": "NZ",
-      "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "padDetail": "Unknown Pad",
-      "orbit": "低軌道（LEO）",
-      "timezone": "Pacific/Auckland",
-      "descriptionEn": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-      "status": "Go",
-      "descriptionJa": "BlackSky Gen-3高解像度地球観測衛星の7番目。"
-    },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
@@ -380,9 +361,38 @@
       "descriptionEn": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
       "status": "TBD",
       "descriptionJa": "Astrobotic Griffin着陸機とそのエンジンのデモンストレーション飛行であり、当初はNASA VIPER(Volatiles Investigating Polar Exploration Rover)ミッション向けに契約されていた。空いたペイロード枠には、AstrolabのFLIP(FLEX Lunar Innovation Platform)月面ローバーが搭載される。"
+    },
+    {
+      "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
+      "name": "New Glenn | Raven-1",
+      "rocket": "New Glenn",
+      "mission": "Raven-1",
+      "date": "2027-02-28",
+      "month": 2,
+      "time": null,
+      "tentative": true,
+      "provider": "Blue Origin（ブルーオリジン）",
+      "country": "US",
+      "pad": "Cape Canaveral SFS, FL, USA",
+      "padDetail": "Launch Complex 36A",
+      "orbit": "静止遷移軌道（GTO）",
+      "timezone": "America/New_York",
+      "descriptionEn": "The first mission of Raven (formerly known as Blue Ring), Blue Origin's all-in-one, high-powered hybrid solar electric and chemical propelled spacecraft, will test the spacecraft's operations in Geostationary Transfer Orbit (GTO), as well as subsequent operations after reaching Geostationary Orbit (GEO).\r\n\r\nIt will carry one of Scout Space's flagship next-generation space domain awareness (SDA) Owl sensors, which is designed to enhance real-time tracking, characterization, and assessment of space objects by integrating advanced optical sensing, onboard artificial intelligence-driven processing, and autonomous decision-making capabilities to deliver domain-wide intelligence in space in support of the U.S. Space Force’s space control mission set.\r\n\r\nRaven will also carry Optimum Technologies (OpTech)'s next-generation Caracal optical payload, which is designed to provide actionable insights on resident space objects and orbital activity and includes onboard image storage, object detection algorithms, and passive thermal control. The payload is designed to operate flexibly across dynamic orbits over a year-long mission profile.\r\n\r\nSeveral internal Blue Origin payloads will also be hosted.",
+      "status": "TBD",
+      "descriptionJa": "Ravenの最初のミッション（以前はBlue Ringとして知られていた、Blue Originの統合型高性能ハイブリッド太陽電池・化学推進宇宙船）は、静止トランスファー軌道（GTO）でのこの宇宙船の運用、および静止軌道（GEO）到達後の後続の運用をテストする。\n\nScout Spaceのフラッグシップ次世代宇宙領域認識（SDA）Owlセンサーを1台搭載する。このセンサーは、高度な光学センシング、機載人工知能駆動処理、および自律意思決定能力を統合することにより、宇宙物体のリアルタイム追跡、特性評価、および評価を強化し、米国宇宙軍の宇宙統制ミッションセットを支援するための宇宙全域の情報提供を行うように設計されている。\n\nRavenはまた、Optimum Technologies (OpTech)の次世代Caracal光学ペイロードを搭載する。このペイロードは、常駐宇宙物体および軌道活動に対する実用的な洞察を提供するように設計されており、機載画像ストレージ、物体検出アルゴリズム、および受動的熱制御が含まれている。このペイロードは、1年間のミッションプロファイルにわたって動的軌道全体で柔軟に動作するように設計されている。\n\n複数のBlue Origin内部ペイロードも搭載される。"
     }
   ],
   "recent": [
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "rocket": "Electron",
+      "mission": "The Fast And The Curious (BlackSky Gen-3 7)",
+      "date": "2026-12-27",
+      "country": "US",
+      "provider": "Rocket Lab",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
       "rocket": "Smart Dragon 3",
@@ -420,16 +430,6 @@
       "date": "2026-12-26",
       "country": "RU",
       "provider": "Russian Space Forces",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-      "rocket": "Long March 2C",
-      "mission": "Yaogan 51-01 to 03",
-      "date": "2026-12-24",
-      "country": "CN",
-      "provider": "China Aerospace Science and Technology Corporation",
       "result": "success",
       "resultLabel": "成功"
     }
