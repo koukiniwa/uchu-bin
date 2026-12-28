@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-28T07:47:08.444Z",
+  "updated": "2026-12-28T18:39:08.524Z",
   "launches": [
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "rocket": "Vega-C",
-      "mission": "IRIDE 1",
-      "date": "2026-12-28",
-      "month": 12,
-      "time": "09:44",
-      "tentative": false,
-      "provider": "Avio S.p.A",
-      "country": "FR",
-      "pad": "Guiana Space Centre, French Guiana",
-      "padDetail": "Ariane Launch Area 1 (ELV)",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Cayenne",
-      "descriptionEn": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-      "status": "Go",
-      "descriptionJa": "European Space Agencyの専用の地球観測コンステレーション「IRIDE」の最初の打ち上げで、搭載されるのは6基のNimbus SAR衛星である。"
-    },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "name": "Falcon 9 Block 5 | USSF-494",
@@ -380,9 +361,38 @@
       "descriptionEn": "The first mission of Raven (formerly known as Blue Ring), Blue Origin's all-in-one, high-powered hybrid solar electric and chemical propelled spacecraft, will test the spacecraft's operations in Geostationary Transfer Orbit (GTO), as well as subsequent operations after reaching Geostationary Orbit (GEO).\r\n\r\nIt will carry one of Scout Space's flagship next-generation space domain awareness (SDA) Owl sensors, which is designed to enhance real-time tracking, characterization, and assessment of space objects by integrating advanced optical sensing, onboard artificial intelligence-driven processing, and autonomous decision-making capabilities to deliver domain-wide intelligence in space in support of the U.S. Space Force’s space control mission set.\r\n\r\nRaven will also carry Optimum Technologies (OpTech)'s next-generation Caracal optical payload, which is designed to provide actionable insights on resident space objects and orbital activity and includes onboard image storage, object detection algorithms, and passive thermal control. The payload is designed to operate flexibly across dynamic orbits over a year-long mission profile.\r\n\r\nSeveral internal Blue Origin payloads will also be hosted.",
       "status": "TBD",
       "descriptionJa": "Ravenの最初のミッション（以前はBlue Ringとして知られていた、Blue Originの統合型高性能ハイブリッド太陽電池・化学推進宇宙船）は、静止トランスファー軌道（GTO）でのこの宇宙船の運用、および静止軌道（GEO）到達後の後続の運用をテストする。\n\nScout Spaceのフラッグシップ次世代宇宙領域認識（SDA）Owlセンサーを1台搭載する。このセンサーは、高度な光学センシング、機載人工知能駆動処理、および自律意思決定能力を統合することにより、宇宙物体のリアルタイム追跡、特性評価、および評価を強化し、米国宇宙軍の宇宙統制ミッションセットを支援するための宇宙全域の情報提供を行うように設計されている。\n\nRavenはまた、Optimum Technologies (OpTech)の次世代Caracal光学ペイロードを搭載する。このペイロードは、常駐宇宙物体および軌道活動に対する実用的な洞察を提供するように設計されており、機載画像ストレージ、物体検出アルゴリズム、および受動的熱制御が含まれている。このペイロードは、1年間のミッションプロファイルにわたって動的軌道全体で柔軟に動作するように設計されている。\n\n複数のBlue Origin内部ペイロードも搭載される。"
+    },
+    {
+      "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
+      "name": "Falcon 9 Block 5 | Crew-14",
+      "rocket": "Falcon 9",
+      "mission": "Crew-14",
+      "date": "2027-03-31",
+      "month": 3,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "US",
+      "pad": "Cape Canaveral SFS, FL, USA",
+      "padDetail": "ケープカナベラル宇宙軍基地 SLC-40",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/New_York",
+      "descriptionEn": "SpaceX Crew-14 is the fourteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
+      "status": "TBD",
+      "descriptionJa": "SpaceX Crew-14は、NASAの Commercial Crew Program の一環として、Crew Dragon宇宙船の国際宇宙ステーションへの14番目の有人運用飛行である。"
     }
   ],
   "recent": [
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "rocket": "Vega-C",
+      "mission": "IRIDE 1",
+      "date": "2026-12-28",
+      "country": "FR",
+      "provider": "Avio S.p.A",
+      "result": "success",
+      "resultLabel": "成功"
+    },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
       "rocket": "Electron",
