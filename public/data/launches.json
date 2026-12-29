@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:30:01.904Z",
+  "updated": "2026-12-29T18:33:21.032Z",
   "launches": [
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
@@ -8,7 +8,7 @@
       "mission": "USSF-494",
       "date": "2026-12-30",
       "month": 12,
-      "time": "01:20",
+      "time": "01:28",
       "tentative": false,
       "provider": "SpaceX",
       "country": "",
@@ -420,16 +420,6 @@
       "date": "2026-12-26",
       "country": "",
       "provider": "SpaceX",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "rocket": "Long March 4B",
-      "mission": "Yaogan 56-04 to 09",
-      "date": "2026-12-26",
-      "country": "CN",
-      "provider": "China Aerospace Science and Technology Corporation",
       "result": "success",
       "resultLabel": "成功"
     }
