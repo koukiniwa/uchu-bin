@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-29T18:33:21.032Z",
+  "updated": "2026-12-30T00:09:21.575Z",
   "launches": [
-    {
-      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "name": "Falcon 9 Block 5 | USSF-494",
-      "rocket": "Falcon 9",
-      "mission": "USSF-494",
-      "date": "2026-12-30",
-      "month": 12,
-      "time": "01:28",
-      "tentative": false,
-      "provider": "SpaceX",
-      "country": "",
-      "pad": "Vandenberg SFB, CA, USA",
-      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/Los_Angeles",
-      "descriptionEn": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-      "status": "Go",
-      "descriptionJa": "United States Space Force向けの機密任務で、SDN Backbone計画用のStarshield衛星のバッチを搭載している。\n\nSpace Data Network Backbone（SDN Backbone）は、増殖型LEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で復元力のある大容量で低遅延のデータ輸送を提供する。SDN Backboneはspace Development Agency（SDA）のTransport Layerと並行して機能し、高スループット、低遅延のデータバックホールを担当する。これらのシステムは、統一されたオープンアーキテクチャを形成し、現在および将来のDepartment of War任務に対して重要なデータ輸送を提供する。"
-    },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -59,6 +40,25 @@
       "descriptionJa": "IGS Optical Time Diversification 1は日本の光学偵察衛星である。この衛星はCabinet Satellite Information Centerによって運用されている。この衛星は日本の国防と民間の自然災害監視の両方に役立つ。\n\nTime Diversification シリーズには、特定の地域への再訪問時間を改善するための中軌道傾斜角LEO偵察衛星が含まれている。"
     },
     {
+      "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+      "name": "Falcon 9 Block 5 | NROL-159",
+      "rocket": "Falcon 9",
+      "mission": "NROL-159",
+      "date": "2027-01-12",
+      "month": 1,
+      "time": "18:20",
+      "tentative": false,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+      "status": "Go",
+      "descriptionJa": "SpaceXとNorthrop Grummanが国家偵察局向けに構築した偵察衛星コンステレーションの17番目のバッチで、画像処理およびその他の偵察能力を提供するものである。"
+    },
+    {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
       "name": "Long March 12 | SatNet LEO Group TBD?",
       "rocket": "Long March 12",
@@ -84,8 +84,8 @@
       "mission": "Starliner-1",
       "date": "2027-01-19",
       "month": 1,
-      "time": null,
-      "tentative": true,
+      "time": "19:35",
+      "tentative": false,
       "provider": "ULA（ユナイテッド・ローンチ・アライアンス）",
       "country": "",
       "pad": "Cape Canaveral SFS, FL, USA",
@@ -93,7 +93,7 @@
       "orbit": "低軌道（LEO）",
       "timezone": "America/New_York",
       "descriptionEn": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
-      "status": "TBC",
+      "status": "Go",
       "descriptionJa": "Starliner-1は、NASAの商業乗員計画の一部として、International Space StationへのStarlinairの初の運用飛行である。2024年のCrew Flight Test任務中にStarlinairの宇宙船のRCS姿勢制御システムの問題により、NASAによってこの任務は乗員を輸送しないように再調整された。代わりに、軌道上の実験室に必要な貨物を配送し、Crew Flight Test任務後に実装されたシステムアップグレードの飛行中検証を可能にするであろう。"
     },
     {
@@ -410,16 +410,6 @@
       "date": "2026-12-27",
       "country": "CN",
       "provider": "China Rocket Co. Ltd.",
-      "result": "success",
-      "resultLabel": "成功"
-    },
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "rocket": "Falcon 9",
-      "mission": "Starlink Group 15-21",
-      "date": "2026-12-26",
-      "country": "",
-      "provider": "SpaceX",
       "result": "success",
       "resultLabel": "成功"
     }
