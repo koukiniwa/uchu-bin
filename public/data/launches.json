@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:13:08.048Z",
+  "updated": "2026-12-31T10:16:53.826Z",
   "launches": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -382,16 +382,5 @@
       "descriptionJa": "SpaceX Crew-14は、NASAの Commercial Crew Program の一環として、Crew Dragon宇宙船の国際宇宙ステーションへの14番目の有人運用飛行である。"
     }
   ],
-  "recent": [
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "rocket": "Vega-C",
-      "mission": "IRIDE 1",
-      "date": "2026-12-28",
-      "country": "FR",
-      "provider": "Avio S.p.A",
-      "result": "success",
-      "resultLabel": "成功"
-    }
-  ]
+  "recent": []
 }
