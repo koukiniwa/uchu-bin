@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:16:53.826Z",
+  "updated": "2026-12-31T18:27:13.492Z",
   "launches": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -8,17 +8,17 @@
       "mission": "Amazon Leo (LF-05)",
       "date": "2027-01-07",
       "month": 1,
-      "time": null,
-      "tentative": true,
+      "time": "23:59",
+      "tentative": false,
       "provider": "SpaceX",
       "country": "US",
       "pad": "Cape Canaveral SFS, FL, USA",
       "padDetail": "ケープカナベラル宇宙軍基地 SLC-40",
       "orbit": "低軌道（LEO）",
       "timezone": "America/New_York",
-      "descriptionEn": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
-      "status": "TBC",
-      "descriptionJa": "Amazon Leoは、以前Project Kuiperとして知られていた、Amazonの子会社であるKuiper Systems LLCによって管理されるブロードバンドインターネットアクセスを提供するために設計された低軌道の衛星メガコンステレーションです。このコンステレーションは3,276個の衛星で構成される予定です。衛星は3つの軌道層の98個の軌道面に配置される予定であり、高度590km、610km、630kmにあります。"
+      "descriptionEn": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
+      "status": "Go",
+      "descriptionJa": "Amazon Leoは、以前Project Kuiperとして知られており、Amazon傘下のKuiper Systems LLCが管理するブロードバンドインターネットアクセスを提供するために設計された低軌道の巨大衛星群である。この星座は3,276基の衛星で構成される予定である。衛星は98の軌道面に配置され、3つの軌道層（高度590km、610km、630km）に分かれる予定である。\n\nこの打ち上げは24基の衛星を軌道に運ぶ。"
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
@@ -38,6 +38,25 @@
       "descriptionEn": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
       "status": "Go",
       "descriptionJa": "United States Space Force向けの極秘ミッションで、SDN Baconboneプログラム用のStarshield衛星のバッチを搭載している。\n\nSpace Data Network Backbone（SDN Backbone）は、拡張型のLEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で復元力がある、高容量かつ低遅延のデータ転送を提供する。SDN Backboneはspace Development Agency（SDA）のTransport Layerと並行して動作し、高スループット、低遅延のデータバックホールを担当する。これらのシステムは、統一されたオープンアーキテクチャを形成し、現在および将来のDepartment of War任務に向けた重要なデータ転送を提供する。"
+    },
+    {
+      "id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+      "rocket": "Falcon 9",
+      "mission": "USSF-xxx (\"R-10\")",
+      "date": "2027-01-10",
+      "month": 1,
+      "time": null,
+      "tentative": true,
+      "provider": "SpaceX",
+      "country": "",
+      "pad": "Vandenberg SFB, CA, USA",
+      "padDetail": "ヴァンデンバーグ宇宙軍基地 SLC-4E",
+      "orbit": "低軌道（LEO）",
+      "timezone": "America/Los_Angeles",
+      "descriptionEn": "Note: USSF designation TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+      "status": "TBC",
+      "descriptionJa": "注記：USSF指定はTBD。\n\nUnited States Space Forceの極秘任務で、SDN Backboneプログラム向けのStarshieldサテライトのバッチを搭載。\n\nSpace Data Network Backbone（SDN Backbone）は、拡散型LEO衛星コンステレーションであり、統合通信ネットワークとして機能し、Joint Forceに対して堅牢で復元力があり、高容量で低遅延のデータ転送を提供する。SDN Backboneは、Space Development Agency（SDA）のTransport Layerと並行して機能し、高スループット、低遅延のデータバックホールを担当する。これらのシステムは、現在および将来のDepartment of War任務に向けて、重要なデータ転送を提供する統一されたオープンアーキテクチャを形成する。"
     },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -361,25 +380,6 @@
       "descriptionEn": "The first mission of Raven (formerly known as Blue Ring), Blue Origin's all-in-one, high-powered hybrid solar electric and chemical propelled spacecraft, will test the spacecraft's operations in Geostationary Transfer Orbit (GTO), as well as subsequent operations after reaching Geostationary Orbit (GEO).\r\n\r\nIt will carry one of Scout Space's flagship next-generation space domain awareness (SDA) Owl sensors, which is designed to enhance real-time tracking, characterization, and assessment of space objects by integrating advanced optical sensing, onboard artificial intelligence-driven processing, and autonomous decision-making capabilities to deliver domain-wide intelligence in space in support of the U.S. Space Force’s space control mission set.\r\n\r\nRaven will also carry Optimum Technologies (OpTech)'s next-generation Caracal optical payload, which is designed to provide actionable insights on resident space objects and orbital activity and includes onboard image storage, object detection algorithms, and passive thermal control. The payload is designed to operate flexibly across dynamic orbits over a year-long mission profile.\r\n\r\nSeveral internal Blue Origin payloads will also be hosted.",
       "status": "TBD",
       "descriptionJa": "Ravenの最初のミッション（以前はBlue Ringとして知られていた、Blue Originの統合型高性能ハイブリッド太陽電池・化学推進宇宙船）は、静止トランスファー軌道（GTO）でのこの宇宙船の運用、および静止軌道（GEO）到達後の後続の運用をテストする。\n\nScout Spaceのフラッグシップ次世代宇宙領域認識（SDA）Owlセンサーを1台搭載する。このセンサーは、高度な光学センシング、機載人工知能駆動処理、および自律意思決定能力を統合することにより、宇宙物体のリアルタイム追跡、特性評価、および評価を強化し、米国宇宙軍の宇宙統制ミッションセットを支援するための宇宙全域の情報提供を行うように設計されている。\n\nRavenはまた、Optimum Technologies (OpTech)の次世代Caracal光学ペイロードを搭載する。このペイロードは、常駐宇宙物体および軌道活動に対する実用的な洞察を提供するように設計されており、機載画像ストレージ、物体検出アルゴリズム、および受動的熱制御が含まれている。このペイロードは、1年間のミッションプロファイルにわたって動的軌道全体で柔軟に動作するように設計されている。\n\n複数のBlue Origin内部ペイロードも搭載される。"
-    },
-    {
-      "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
-      "name": "Falcon 9 Block 5 | Crew-14",
-      "rocket": "Falcon 9",
-      "mission": "Crew-14",
-      "date": "2027-03-31",
-      "month": 3,
-      "time": null,
-      "tentative": true,
-      "provider": "SpaceX",
-      "country": "US",
-      "pad": "Cape Canaveral SFS, FL, USA",
-      "padDetail": "ケープカナベラル宇宙軍基地 SLC-40",
-      "orbit": "低軌道（LEO）",
-      "timezone": "America/New_York",
-      "descriptionEn": "SpaceX Crew-14 is the fourteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
-      "status": "TBD",
-      "descriptionJa": "SpaceX Crew-14は、NASAの Commercial Crew Program の一環として、Crew Dragon宇宙船の国際宇宙ステーションへの14番目の有人運用飛行である。"
     }
   ],
   "recent": []
