@@ -29,25 +29,6 @@
   "articles": [],
   "upcoming": [
     {
-      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "name": "Long March 4B | Unknown Payload",
-      "rocket": "Long March 4B",
-      "mission": "Unknown Payload",
-      "date": "2026-12-26",
-      "month": 12,
-      "time": "11:40",
-      "tentative": false,
-      "provider": "CASC（中国航天科技集団）",
-      "country": "CN",
-      "pad": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "padDetail": "Launch Area 94 (SLS-2 / 603)",
-      "orbit": "Unknown",
-      "timezone": "Asia/Shanghai",
-      "descriptionEn": "Details TBD.",
-      "status": "Go",
-      "descriptionJa": "詳細は未定です。"
-    },
-    {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
       "name": "Long March 12 | SatNet LEO Group TBD?",
       "rocket": "Long March 12",
@@ -67,5 +48,5 @@
       "descriptionJa": "中国の国有企業China Satellite Network Groupが運営するSatNet衛星群向けの低軌道通信衛星9機。\n\nこの衛星群は最終的に13000機の衛星で構成される予定である。"
     }
   ],
-  "updated": "2026-12-25T20:46:14.715Z"
+  "updated": "2026-12-31T21:31:01.064Z"
 }

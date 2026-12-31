@@ -46,7 +46,26 @@
       "descriptionEn": "Second of EUMETSAT's second generation of Metop weather satellites.",
       "status": "TBD",
       "descriptionJa": "EUMETSAT の第2世代Metop気象衛星の2番目。"
+    },
+    {
+      "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+      "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+      "rocket": "Ariane 6",
+      "mission": "Galileo L15 (FOC FM28 & FM31)",
+      "date": "2027-02-28",
+      "month": 2,
+      "time": null,
+      "tentative": true,
+      "provider": "Arianespace（アリアンスペース）",
+      "country": "FR",
+      "pad": "Guiana Space Centre, French Guiana",
+      "padDetail": "クールー宇宙センター ELA-4",
+      "orbit": "中軌道（MEO）",
+      "timezone": "America/Cayenne",
+      "descriptionEn": "Payload consists of two satellites for Europe's Galileo navigation system.",
+      "status": "TBD",
+      "descriptionJa": "ペイロードはEuropeのGalileo航法システム用の2つの衛星で構成されている。"
     }
   ],
-  "updated": "2026-12-25T20:44:03.138Z"
+  "updated": "2026-12-31T21:28:50.018Z"
 }
